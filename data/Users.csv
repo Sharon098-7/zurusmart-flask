@@ -1,0 +1,1000 @@
+user_id,name,email,preferences,gender,age,adult_count,children_count
+1,Elizabeth Chebet,elizabeth.chebet@example.com,"Somali Ostrich, Birdwatching, hiking",Female,20,1,0
+2,Talia Muthoni,talia.muthoni@example.com,"Camping, July-October; December-March, Black Rhino",Female,41,2,2
+3,John Kamau,john.kamau@example.com,"June-October; December-March, Elephant tracking & observation, July",Male,26,2,0
+4,Farouk Obiero,farouk.obiero@example.com,"June-October; December-March, Community cultural tours, Eland",Female,32,1,0
+5,Paul Onyango,paul.onyango@example.com,"June-October; January-March, Birdwatching, July",Male,32,2,2
+6,Farida Njeri,farida.njeri@example.com,"Giraffe, Camping, hiking",Female,22,2,0
+7,Linda Nyambura,linda.nyambura@example.com,"July-October, African Elephant, Camping",Female,18,2,1
+8,Paul Kamau,paul.kamau@example.com,"Hyena, July-October, Snorkeling and Diving in coral reefs",Female,22,2,2
+9,James Aisha,james.aisha@example.com,"Game drives, June-October; December-March, July",Female,29,2,0
+10,George Kiptoo,george.kiptoo@example.com,"Game Drives, Sea Urchin, hiking",Male,53,2,2
+11,George Ochieng,george.ochieng@example.com,"Elephant, Forest hiking & trekking, June-October; December-March",Female,38,2,2
+12,Susan Kiptoo,susan.kiptoo@example.com,"Gerenuk, Forest hiking & trekking, June-September; December-February",Male,24,1,1
+13,Robert Waweru,robert.waweru@example.com,"June-September, Honey hunting, wildlife",Female,65,1,2
+14,Farida Aisha,farida.aisha@example.com,"June-Ocober, Baboon, safari",Male,59,2,2
+15,James Mwangi,james.mwangi@example.com,"JuneOctober; DecemberMarch, Buffalo, Cultural Tour",Male,30,1,2
+16,Charles Okello,charles.okello@example.com,"Birdwatching, July-October, Bush Pig",Female,46,1,2
+17,Catherine Njeri,catherine.njeri@example.com,"Game drives and guided walks, August-December, Leopard",Female,46,1,2
+18,Anne Kamau,anne.kamau@example.com,"Game drives, Sandgrouse, December-March; July October",Male,60,1,0
+19,Joseph Kamau,joseph.kamau@example.com,"Buffalo, June-September, Game drives",Female,47,1,2
+20,Farouk Obiero,farouk.obiero@example.com,"June-October, Cheetah, Night game drives",Male,59,2,0
+21,Samuel Onyango,samuel.onyango@example.com,"Exclusive tented camp, Hippo, June-September",Female,41,1,0
+22,Alice Okello,alice.okello@example.com,"Birdwatching, Grevy's Zebra, June-September",Male,39,2,1
+23,Michael Aisha,michael.aisha@example.com,"Cheetah, Photography, wildlife",Male,68,2,1
+24,David Kirimi,david.kirimi@example.com,"June-October; December-March, Reticulated Giraffe, Game drives",Female,49,1,2
+25,Michael Chebet,michael.chebet@example.com,"Game drives, Greater Kudu, hiking",Male,42,1,1
+26,Farida Otieno,farida.otieno@example.com,"August-December, Elephant, hiking",Female,53,2,0
+27,Mary Mutiso,mary.mutiso@example.com,"Crocodile, JuneOctober; DecemberMarch, Camping",Male,43,2,2
+28,George Obiero,george.obiero@example.com,"August-December, Elephant, Guided Safaris",Female,26,2,1
+29,Elizabeth Mutiso,elizabeth.mutiso@example.com,"Elephant, Game Drives, July",Male,56,2,0
+30,Alice Obiero,alice.obiero@example.com,"June-October, Reticulated Giraffe, Bird watching",Male,22,1,1
+31,John Obiero,john.obiero@example.com,"Night game drives, Ostrich, July",Female,33,2,2
+32,Robert Mutiso,robert.mutiso@example.com,"June-October, Elephant tracking & observation, Zebra",Male,53,1,1
+33,Margaret Muthoni,margaret.muthoni@example.com,"Bird watching, June-October, Stork",Male,63,2,2
+34,Grace Aisha,grace.aisha@example.com,"Bush Pig, Photos & Videos, June-September",Female,55,1,2
+35,Joseph Korir,joseph.korir@example.com,"Turtle conservation and hatchling release experiences, Grevy's Zebra, June-October; January-March",Male,21,2,1
+36,Michael Chebet,michael.chebet@example.com,"Camel ridES, African Elephant, safari",Female,62,2,2
+37,Jane Koech,jane.koech@example.com,"Carmel Rides, Gazelle, July",Female,34,1,2
+38,Daniel Koech,daniel.koech@example.com,"June-September; January-February, Leopard, Landscape exploration",Female,62,2,2
+39,Farouk Barasa,farouk.barasa@example.com,"Guided walks, June-October; December-March, Elephant",Male,29,2,2
+40,George Kamau,george.kamau@example.com,"Landscape exploration, June-October; December-March, Lilac-breasted Roller",Male,39,1,1
+41,Peter Onyango,peter.onyango@example.com,"Common Zebra, River safaris & canoe excursions, June-October; November-May",Female,55,1,2
+42,Farida Mutiso,farida.mutiso@example.com,"Grevy's Zebra, June-September, July",Female,41,2,2
+43,Peter Aisha,peter.aisha@example.com,"Elephant, June-October; December-March, safari",Female,50,1,2
+44,Charles Koech,charles.koech@example.com,"Turtle conservation and hatchling release experiences, Eland, June-September",Male,60,2,2
+45,John Kirimi,john.kirimi@example.com,"Elephant, July-October; December-March, Game drives",Male,50,2,0
+46,Farida Kamau,farida.kamau@example.com,"July-October, Camping, July",Female,22,2,1
+47,James Wanjiku,james.wanjiku@example.com,"July-October, Lion, Rangeland tours",Male,29,2,1
+48,Robert Okello,robert.okello@example.com,"Elephant, Bird watching, July",Female,20,2,0
+49,Farida Leshoone,farida.leshoone@example.com,"Honey hunting, Pelican, safari",Male,63,1,1
+50,Farouk Cheruiyot,farouk.cheruiyot@example.com,"June-October, Elephant, Rangeland tours",Female,62,2,0
+51,Margaret Kamau,margaret.kamau@example.com,"Grevy's Zebra, December-March; July October, Camping",Male,58,1,1
+52,Charles Korir,charles.korir@example.com,"Elephant tracking, June-October; December-March, Tana Red Monkey",Female,28,2,1
+53,Lucy Kirimi,lucy.kirimi@example.com,"Mangrove canoe excursions, December-March; July October, safari",Male,33,2,2
+54,Samuel Waweru,samuel.waweru@example.com,"Fly camping, June-October; December-March, Waterbuck",Female,24,2,0
+55,Robert Aisha,robert.aisha@example.com,"July-October, Honey hunting, Giraffe",Female,65,2,0
+56,Alice Okello,alice.okello@example.com,"June-October; December-March, Birdwatching, Warthog",Male,26,1,1
+57,Paul Leshoone,paul.leshoone@example.com,"August-December, Hiking, Grevy's Zebra",Female,46,2,0
+58,Paul Leshoone,paul.leshoone@example.com,"Bat-eared Fox, June-October, Photography",Male,62,1,2
+59,Robert Koech,robert.koech@example.com,"Zebra, Camping, June-October; November-May",Female,56,1,1
+60,Paul Okello,paul.okello@example.com,"Birdwatching, Oryx, June-October; December-March",Female,49,2,1
+61,Michael Leshoone,michael.leshoone@example.com,"Elephant, December-March; July October, Camping",Male,21,2,2
+62,Samuel Koech,samuel.koech@example.com,"July-October, Birdwatching, Hornbill",Male,39,1,0
+63,Linda Barasa,linda.barasa@example.com,"June-October; December-March, Birdwatching, Cheetah",Male,61,2,0
+64,John Waweru,john.waweru@example.com,"June-October, Sandgrouse, July",Female,63,1,1
+65,Paul Wanjiku,paul.wanjiku@example.com,"June-September; January-February, Reticulated Giraffe, wildlife",Female,50,2,1
+66,George Koech,george.koech@example.com,"June-October, de brazza's colobus monkey, Game Drives",Female,61,1,2
+67,Lucy Obiero,lucy.obiero@example.com,"June-October; December-March, Bush Pig, Fishing",Female,66,1,0
+68,Talia Muthoni,talia.muthoni@example.com,"Grevy's Zebra, June-October, Fishing",Female,67,1,0
+69,John Mwangi,john.mwangi@example.com,"June-September; January-February, Birdwatching, Hyena",Male,23,1,0
+70,Anne Kamau,anne.kamau@example.com,"Eland, June-October; January-March, Guided walks",Male,39,1,2
+71,George Okello,george.okello@example.com,"JuneOctober; DecemberMarch, Bush Pig, July",Male,65,2,2
+72,David Mwangi,david.mwangi@example.com,"Ostrich, Camping, July",Female,60,2,1
+73,Michael Korir,michael.korir@example.com,"Mangrove canoe excursions, June-October, Oryx",Female,46,1,1
+74,Joseph Chebet,joseph.chebet@example.com,"July-October, Somali Ostrich, wildlife",Female,19,1,1
+75,George Wanjiku,george.wanjiku@example.com,"Hiking, December-March; July October, Zebra",Female,58,1,1
+76,John Ochieng,john.ochieng@example.com,"Exclusive tented camp, Cheetah, June-October",Male,39,2,0
+77,Peter Ochieng,peter.ochieng@example.com,"Greater Kudu, Game drives, July",Male,69,2,0
+78,Samuel Wanjiku,samuel.wanjiku@example.com,"Bird watching, Stork, wildlife",Female,36,1,0
+79,Anne Leshoone,anne.leshoone@example.com,"Camping, Leopard, July",Female,52,2,0
+80,Anne Obiero,anne.obiero@example.com,"Grevy's Zebra, June-October; December-March, wildlife",Female,20,1,2
+81,Mary Koech,mary.koech@example.com,"Grevy's Zebra, Photoghraphic safaris, hiking",Female,69,1,2
+82,Anne Mwangi,anne.mwangi@example.com,"Zebra, Nature Walks, safari",Female,48,2,0
+83,Elizabeth Kamau,elizabeth.kamau@example.com,"Canopy Walk, June-October, Greater Kudu",Female,48,1,1
+84,Linda Cheruiyot,linda.cheruiyot@example.com,"Giraffe, beach & bush experience, June-October; December-March",Female,46,2,0
+85,Farida Muthoni,farida.muthoni@example.com,"Birdwatching, Tana Red Monkey, June-October; December-March",Female,19,2,1
+86,Linda Kiptoo,linda.kiptoo@example.com,"Buffalo, Walking safaris, August-December",Female,46,2,2
+87,Talia Okello,talia.okello@example.com,"Snorkeling and Scuba diving in coral reefs, African Elephant, June-September; December-February",Female,51,2,2
+88,David Aisha,david.aisha@example.com,"Game Drives, June-September, Retuculated Giraffe",Male,20,2,1
+89,Robert Obiero,robert.obiero@example.com,"Camping, Reticulated Giraffe, hiking",Female,44,2,0
+90,Paul Njeri,paul.njeri@example.com,"Game drives, June-October; December-March, hiking",Female,18,1,0
+91,David Muthoni,david.muthoni@example.com,"Lion, June-October; December-March, Photography",Female,55,2,1
+92,Samuel Koech,samuel.koech@example.com,"African Elephant, Game drives and guided walks, safari",Female,35,2,0
+93,Anne Barasa,anne.barasa@example.com,"Game drives, June-October; December-March, Wild Dog",Male,20,1,0
+94,Farouk Kimani,farouk.kimani@example.com,"Photoghraphic safaris, Elephant, June-October; December-March",Male,18,1,2
+95,Linda Koech,linda.koech@example.com,"Elephant, Birdwatching, hiking",Female,58,2,1
+96,Charles Okello,charles.okello@example.com,"June-September, Sandgrouse, Boat cruises",Female,22,1,0
+97,Robert Nyambura,robert.nyambura@example.com,"June-October, Vulture, wildlife",Female,57,1,2
+98,James Ochieng,james.ochieng@example.com,"July-October, Game drives, hiking",Male,48,2,0
+99,Margaret Mwangi,margaret.mwangi@example.com,"Camping, June-October; December-March, Elephant",Male,68,2,0
+100,Michael Muthoni,michael.muthoni@example.com,"Bush Pig, June-September, Night game drives",Female,31,1,1
+101,Michael Onyango,michael.onyango@example.com,"June-October; December-March, Guided Safaris, Grevy's Zebra",Female,18,2,0
+102,Grace Chebet,grace.chebet@example.com,"Gerenuk, Game drives (both day and night), June-September; December-February",Male,29,1,2
+103,Elizabeth Mutiso,elizabeth.mutiso@example.com,"Elephant tracking, June-September, Heron",Male,55,1,0
+104,Jane Waweru,jane.waweru@example.com,"June-October, Birdwatching, Grevy's Zebra",Female,20,2,1
+105,Catherine Wanjiku,catherine.wanjiku@example.com,"Elephant tracking & observation, Grevy's Zebra, safari",Female,50,1,0
+106,Talia Aisha,talia.aisha@example.com,"Buffalo, Night game drives, hiking",Female,67,1,0
+107,Elizabeth Korir,elizabeth.korir@example.com,"Grassland Restoration Tours, June-October; December-March, Generuk",Male,34,1,1
+108,Peter Aisha,peter.aisha@example.com,"JuneOctober; DecemberMarch, Giraffe, Carmel Rides",Female,26,2,0
+109,Paul Mwangi,paul.mwangi@example.com,"December-March; July October, Elephant, Night game drives",Male,47,2,0
+110,Samuel Chebet,samuel.chebet@example.com,"June-October, Elephant, Game drives",Male,64,1,1
+111,Alice Obiero,alice.obiero@example.com,"Impala, June-October; January-March, Nature Walks",Male,64,2,0
+112,Susan Cheruiyot,susan.cheruiyot@example.com,"Lion, June-September; January-February, Game Drives",Male,55,1,2
+113,Farouk Wanjiku,farouk.wanjiku@example.com,"Bush Walks, August-December, safari",Female,62,1,0
+114,Paul Otieno,paul.otieno@example.com,"Game drives, Reticulated Giraffe, June-October; December-March",Male,32,1,0
+115,Susan Koech,susan.koech@example.com,"Hippo, June-October; December-March, wildlife",Female,38,1,1
+116,George Onyango,george.onyango@example.com,"July-October; December-March, Carmel Rides, Buffalo",Female,45,1,1
+117,David Cheruiyot,david.cheruiyot@example.com,"Crab, beach & bush experience, June-October",Male,70,2,1
+118,Joseph Kimani,joseph.kimani@example.com,"Somali Ostrich, June-September, Game drives",Female,35,1,1
+119,Paul Aisha,paul.aisha@example.com,"Boat cruises, Reticulated Giraffe, June-October",Female,63,2,0
+120,Rose Koech,rose.koech@example.com,"Game Drives, Gerenuk, July-October",Female,19,1,2
+121,Talia Okello,talia.okello@example.com,"June-October, Grant's Gazelle, Walking safaris",Female,23,2,2
+122,Robert Koech,robert.koech@example.com,"Camel trekking, Hare, safari",Male,55,2,2
+123,Joseph Kirimi,joseph.kirimi@example.com,"June-October, Walking safaris, Hyena",Female,33,2,1
+124,Catherine Nyambura,catherine.nyambura@example.com,"June-October; December-March, Gerenuk, wildlife",Female,69,2,0
+125,Anne Aisha,anne.aisha@example.com,"Ostrich, December-March; July October, wildlife",Female,43,2,0
+126,Elizabeth Kirimi,elizabeth.kirimi@example.com,"Nature Walks, June-September, Beisa Oryx",Female,57,1,0
+127,Alice Koech,alice.koech@example.com,"June-October; December-March, Elephant, hiking",Female,60,2,2
+128,Elizabeth Chebet,elizabeth.chebet@example.com,"Honey hunting, Beisa Oryx, June-October",Female,62,2,2
+129,Robert Kimani,robert.kimani@example.com,"Camping, Grevy's Zebra, June-October",Male,32,2,1
+130,David Kirimi,david.kirimi@example.com,"June-October; December-March, Camel ridES, Retuculated Giraffe",Female,23,2,2
+131,Samuel Leshoone,samuel.leshoone@example.com,"June-September; January-February, Cheetah, Game drives",Male,52,1,2
+132,Farida Mwangi,farida.mwangi@example.com,"Gerenuk, June-October; December-March, Birdwatching",Female,29,2,2
+133,Lucy Leshoone,lucy.leshoone@example.com,"June-October, Birdwatching, Lion",Female,28,2,2
+134,Paul Ochieng,paul.ochieng@example.com,"Mangrove canoe excursions, June-October; January-March, Cheetah",Female,27,1,0
+135,George Aisha,george.aisha@example.com,"Elephant, June-October; December-March, Game drives",Female,24,1,2
+136,Susan Onyango,susan.onyango@example.com,"Nature Walks, Gerenuk, June-October",Male,49,2,2
+137,Robert Kamau,robert.kamau@example.com,"Crocodile, June-October, Bird watching",Female,70,1,2
+138,Peter Kiptoo,peter.kiptoo@example.com,"Orxy, Game drives, June-October; December-March",Female,57,1,2
+139,Joseph Ochieng,joseph.ochieng@example.com,"Guided walks, Giraffe, July-October",Female,65,1,2
+140,Lucy Nyambura,lucy.nyambura@example.com,"Lesser Kudu, Community cultural tours, June-October",Female,47,1,2
+141,Lucy Obiero,lucy.obiero@example.com,"Fishing, June-October, Elephant",Female,46,2,1
+142,Farouk Njeri,farouk.njeri@example.com,"Giraffe, June-October; December-March, Game drives",Male,62,2,1
+143,Mary Wanjiku,mary.wanjiku@example.com,"Bird watching, August-December, Orxy",Male,59,1,0
+144,Farouk Obiero,farouk.obiero@example.com,"Nature and Bird walks, Cheetah, wildlife",Female,27,1,1
+145,Margaret Barasa,margaret.barasa@example.com,"July-October, Giraffe, Walking safaris",Male,61,2,0
+146,Anne Obiero,anne.obiero@example.com,"June-October; December-March, Game drives, Thompson Gazelle",Female,60,1,1
+147,Talia Okello,talia.okello@example.com,"Game Drives, June-September; December-February, de brazza's colobus monkey",Female,62,2,1
+148,Joseph Mutiso,joseph.mutiso@example.com,"June-October; December-March, Beisa Oryx, Bush Walks",Male,35,2,1
+149,Peter Kirimi,peter.kirimi@example.com,"Warthog, Wildlife tracking, wildlife",Female,41,2,0
+150,Linda Onyango,linda.onyango@example.com,"Genet, Classic Game Drives, July",Female,62,2,0
+151,Robert Mwangi,robert.mwangi@example.com,"Night game drives, Gerenuk, June-September",Female,31,1,1
+152,Farida Mutiso,farida.mutiso@example.com,"July-October, Game Drives, wildlife",Male,34,1,1
+153,Paul Kimani,paul.kimani@example.com,"December-March; July October, Orxy, Game drives (both day and night)",Female,21,1,0
+154,Grace Njeri,grace.njeri@example.com,"Wild Dog, Night game drives, June-October",Female,22,2,0
+155,Margaret Mutiso,margaret.mutiso@example.com,"June-October, Waterbuck, safari",Female,63,1,1
+156,James Leshoone,james.leshoone@example.com,"Guided walks, June-October, Topi",Female,36,2,1
+157,George Waweru,george.waweru@example.com,"June-Ocober, Bird watching, July",Male,52,2,1
+158,Susan Waweru,susan.waweru@example.com,"Birdwatching, Greater Kudu, June-September; January-February",Male,59,2,1
+159,Grace Wanjiku,grace.wanjiku@example.com,"Guided walks, June-October; December-March, Grevy's Zebra",Male,26,1,0
+160,Talia Okello,talia.okello@example.com,"Lesser Kudu, Nature Walks, August-December",Female,34,2,2
+161,Daniel Barasa,daniel.barasa@example.com,"Lobster, cultural safaris, July",Male,45,1,0
+162,Samuel Nyambura,samuel.nyambura@example.com,"Generuk, Camel safaris, June-October",Male,19,1,0
+163,Alice Otieno,alice.otieno@example.com,"Impala, June-October; January-March, wildlife",Female,61,2,2
+164,Margaret Onyango,margaret.onyango@example.com,"Forest hiking & trekking, Gravey's Zebra, hiking",Male,47,1,2
+165,Mary Nyambura,mary.nyambura@example.com,"June-October; December-March, Lion, Rangeland tours",Female,65,2,0
+166,Elizabeth Okello,elizabeth.okello@example.com,"June-October; December-March, Sunbathing, Eland",Female,61,2,0
+167,Farida Chebet,farida.chebet@example.com,"Grevy's Zebra, Birdwatching, December-March; July October",Female,33,1,2
+168,John Okello,john.okello@example.com,"Grassland Restoration Tours, Sandgrouse, July",Female,63,1,2
+169,Jane Okello,jane.okello@example.com,"August-December, Common Zebra, July",Female,69,2,2
+170,Susan Wanjiku,susan.wanjiku@example.com,"Beisa Orxy, Camel trekking, July-October; December-March",Male,40,1,0
+171,Charles Kirimi,charles.kirimi@example.com,"Elephant, June-September, safari",Female,56,2,1
+172,Peter Cheruiyot,peter.cheruiyot@example.com,"Hyena, Camping, December-March; July October",Female,36,1,2
+173,Robert Kimani,robert.kimani@example.com,"June-September; December-February, Game drives, July",Male,21,2,1
+174,James Koech,james.koech@example.com,"Safaris, Buffalo, July",Male,56,1,1
+175,Michael Kirimi,michael.kirimi@example.com,"June-September; December-February, Game Drives, July",Male,51,2,0
+176,Talia Mutiso,talia.mutiso@example.com,"Zebra, Game drives, June-October; December-March",Female,25,1,0
+177,Elizabeth Kimani,elizabeth.kimani@example.com,"July-October, Warthog, Bird watching",Male,59,2,1
+178,Charles Chebet,charles.chebet@example.com,"June-October; December-March, Photoghraphic safaris, July",Male,41,1,0
+179,Michael Kiptoo,michael.kiptoo@example.com,"June-October; January-March, Snorkeling and Diving in coral reefs, Ostrich",Female,28,1,2
+180,Talia Okello,talia.okello@example.com,"July-October, Oryx, Night game drives",Male,42,1,2
+181,Jane Obiero,jane.obiero@example.com,"June-October, Game Drives, Gerenuk",Female,24,2,1
+182,John Mwangi,john.mwangi@example.com,"June-September, Giraffe, Game drives",Female,18,1,1
+183,Joseph Kiptoo,joseph.kiptoo@example.com,"Game drives, June-October, wildlife",Female,47,2,2
+184,Mary Otieno,mary.otieno@example.com,"Lion, Game drives, July-October",Female,25,1,2
+185,Susan Koech,susan.koech@example.com,"June-September, Community cultural tours, Reticulated Giraffe",Female,27,2,1
+186,Grace Otieno,grace.otieno@example.com,"Greater Kudu, June-October, Elephant tracking",Male,35,1,2
+187,Catherine Njeri,catherine.njeri@example.com,"Reticulated Giraffe, June-October, hiking",Female,57,1,0
+188,Elizabeth Chebet,elizabeth.chebet@example.com,"Buffalo, Game drives, June-September",Female,39,1,0
+189,Michael Kimani,michael.kimani@example.com,"Avi-fauna, June-October; December-March, Game drives",Male,54,1,1
+190,Susan Kamau,susan.kamau@example.com,"Grevy's Zebra, Camel trekking, June-October; December-March",Male,64,1,0
+191,Robert Mutiso,robert.mutiso@example.com,"June-October, Walking safaris, Grevy's Zebra",Male,33,2,1
+192,Mary Wanjiku,mary.wanjiku@example.com,"August-December, Pangolin, hiking",Male,34,1,0
+193,Mary Aisha,mary.aisha@example.com,"June-September, Beisa Oryx, July",Female,29,1,0
+194,James Njeri,james.njeri@example.com,"June-October; December-March, Photography, Reticulated Giraffe",Male,27,2,1
+195,Jane Obiero,jane.obiero@example.com,"Elephant, Game drives, July",Female,63,1,2
+196,Charles Kimani,charles.kimani@example.com,"Camel trekking, Eland, safari",Male,57,1,1
+197,Jane Kirimi,jane.kirimi@example.com,"Classic Game Drives, Reticulated Giraffe, wildlife",Male,21,1,1
+198,Grace Ochieng,grace.ochieng@example.com,"Game drives (both day and night), July-October, Impala",Female,55,2,2
+199,Robert Chebet,robert.chebet@example.com,"June-September, Elephant, Camping",Male,50,1,0
+200,Joseph Mutiso,joseph.mutiso@example.com,"Hippo, June-October; December-March, hiking",Male,21,1,1
+201,Margaret Kirimi,margaret.kirimi@example.com,"June-October; December-March, Beisa Orxy, Landscape exploration",Male,36,2,1
+202,Charles Wanjiku,charles.wanjiku@example.com,"African Elephant, beach & bush experience, June-October; December-March",Female,65,1,1
+203,George Waweru,george.waweru@example.com,"June-September, Bird watching, July",Male,67,2,0
+204,Robert Ochieng,robert.ochieng@example.com,"June-September, Zebra, safari",Male,26,1,0
+205,Samuel Njeri,samuel.njeri@example.com,"Buffalo, July-October, safari",Female,47,1,2
+206,John Mutiso,john.mutiso@example.com,"July-October, Landscape exploration, safari",Female,62,2,1
+207,Lucy Leshoone,lucy.leshoone@example.com,"June-September; December-February, Guided walks, Topi",Female,35,2,2
+208,Michael Mutiso,michael.mutiso@example.com,"Giraffe, June-October; December-March, Camping",Female,43,1,2
+209,David Obiero,david.obiero@example.com,"Camel ridES, Oryx, wildlife",Female,56,1,1
+210,Daniel Chebet,daniel.chebet@example.com,"Cheetah, June-October; December-March, hiking",Female,53,1,1
+211,Samuel Barasa,samuel.barasa@example.com,"Elephant tracking & observation, June-October; December-March, Elephant",Female,35,2,2
+212,Alice Kimani,alice.kimani@example.com,"June-September, Birdwatching, Gravey's Zebra",Male,59,2,0
+213,James Otieno,james.otieno@example.com,"Camping, Warthog, June-October; December-March",Female,40,1,2
+214,David Kirimi,david.kirimi@example.com,"Grevy's Zebra, Camping, June-October",Female,26,1,0
+215,Margaret Kirimi,margaret.kirimi@example.com,"Guided Safaris, Lion, JuneOctober; DecemberMarch",Female,25,1,0
+216,Daniel Ochieng,daniel.ochieng@example.com,"Tana River Mangabey, June-October, hiking",Male,21,1,2
+217,Michael Wanjiku,michael.wanjiku@example.com,"Game drives, Oryx, December-March; July October",Female,44,1,1
+218,Peter Kamau,peter.kamau@example.com,"June-October; December-March, Bush Walks, Retuculated Giraffe",Female,39,2,2
+219,Mary Aisha,mary.aisha@example.com,"Elephant, JuneOctober; DecemberMarch, wildlife",Female,28,1,2
+220,Linda Mwangi,linda.mwangi@example.com,"Camel trekking, July-October, Retuculated Giraffe",Female,29,2,0
+221,George Wanjiku,george.wanjiku@example.com,"Cheetah, Carmel Rides, wildlife",Male,22,1,2
+222,George Okello,george.okello@example.com,"Waterfall visits & natural pools, June-September, Elephant",Female,67,1,1
+223,Robert Cheruiyot,robert.cheruiyot@example.com,"Game Drives, Crocodile, June-October",Female,60,1,2
+224,Catherine Korir,catherine.korir@example.com,"Elephant, June-October, wildlife",Male,61,2,2
+225,George Mwangi,george.mwangi@example.com,"June-October, Gazelle, Camping",Female,58,2,0
+226,Robert Mutiso,robert.mutiso@example.com,"August-December, Dugong, Game drives",Female,38,2,1
+227,Lucy Kimani,lucy.kimani@example.com,"June-October, Birdwatching & photography safaris, Elephant",Female,33,1,1
+228,Catherine Chebet,catherine.chebet@example.com,"Birdwatching, June-October, July",Male,58,1,0
+229,Alice Obiero,alice.obiero@example.com,"July-October; December-March, Guided Safaris, Lion",Female,19,2,1
+230,George Leshoone,george.leshoone@example.com,"Grevy's Zebra, June-October; November-May, wildlife",Male,22,2,1
+231,Alice Wanjiku,alice.wanjiku@example.com,"Slow Safari, Secretary Bird, wildlife",Female,22,2,2
+232,James Korir,james.korir@example.com,"Camping, June-October, safari",Female,70,2,0
+233,Samuel Kirimi,samuel.kirimi@example.com,"Camping, Sea Bird, hiking",Male,24,1,1
+234,George Waweru,george.waweru@example.com,"June-October; December-March, Dugong, Night game drives",Female,65,1,0
+235,Anne Kirimi,anne.kirimi@example.com,"June-October, Zebra, Carmel Rides",Male,60,1,2
+236,Margaret Korir,margaret.korir@example.com,"Lion, June-October; December-March, Bird watching",Male,54,2,1
+237,Margaret Waweru,margaret.waweru@example.com,"June-October; December-March, Hirola, July",Male,61,2,0
+238,Jane Kamau,jane.kamau@example.com,"Greater Kudu, Bush Walks, hiking",Female,42,1,1
+239,Charles Leshoone,charles.leshoone@example.com,"African Elephant, Carbon Project Insights, June-Ocober",Male,34,2,0
+240,Jane Aisha,jane.aisha@example.com,"Sea Bird, July-October, Elephant tracking",Female,23,1,2
+241,Elizabeth Barasa,elizabeth.barasa@example.com,"Baboon, Night game drives, wildlife",Male,68,1,2
+242,Farida Aisha,farida.aisha@example.com,"Zebra, June-October; December-March, Nature and Bird walks",Female,30,2,1
+243,Daniel Koech,daniel.koech@example.com,"Grevy's Zebra, Wildlife tracking, safari",Female,62,1,1
+244,Daniel Barasa,daniel.barasa@example.com,"Game drives, July-October, hiking",Female,39,2,0
+245,David Waweru,david.waweru@example.com,"June-October; December-March, Photos & Videos, July",Female,62,2,1
+246,Linda Koech,linda.koech@example.com,"Camel safaris, July-October, Tana Red Monkey",Female,54,2,2
+247,Margaret Mutiso,margaret.mutiso@example.com,"Fishing, June-October; November-May, July",Male,54,2,2
+248,Talia Nyambura,talia.nyambura@example.com,"Buffalo, Photoghraphic safaris, June-October; January-March",Male,62,1,2
+249,Linda Waweru,linda.waweru@example.com,"June-October, Photoghraphic safaris, safari",Female,34,1,1
+250,Grace Aisha,grace.aisha@example.com,"June-September; January-February, Sea Bird, Game Drives",Female,18,1,0
+251,James Wanjiku,james.wanjiku@example.com,"June-September; January-February, Cultural Tour, Greater Kudu",Female,21,2,2
+252,Anne Obiero,anne.obiero@example.com,"June-October, African Elephant, wildlife",Female,55,2,2
+253,Lucy Wanjiku,lucy.wanjiku@example.com,"Game drives, Grevy's Zebra, June-October",Female,67,2,1
+254,Talia Onyango,talia.onyango@example.com,"Elephant, June-September, Game Drives",Male,19,1,1
+255,Lucy Wanjiku,lucy.wanjiku@example.com,"Impala, Photos & Videos, safari",Male,46,2,1
+256,Paul Kirimi,paul.kirimi@example.com,"July-October; December-March, Buffalo, Walking safaris",Female,31,2,1
+257,Daniel Mutiso,daniel.mutiso@example.com,"Hartlaub's Turaco, June-October; December-March, Camping",Male,68,2,0
+258,Robert Kiptoo,robert.kiptoo@example.com,"June-October, Guided walks, safari",Female,60,2,1
+259,Joseph Mwangi,joseph.mwangi@example.com,"Forest hiking & trekking, African Wild Dog, safari",Male,68,1,0
+260,Samuel Nyambura,samuel.nyambura@example.com,"Game Drives, Grant's Gazelle, June-October; December-March",Male,57,1,0
+261,Anne Barasa,anne.barasa@example.com,"Bird watching, June-October, Warthog",Female,36,2,2
+262,Rose Leshoone,rose.leshoone@example.com,"June-October, Bird watching, Elephant",Male,52,2,2
+263,Mary Korir,mary.korir@example.com,"African Wild Dog, June-October; December-March, Photography",Female,66,1,1
+264,Linda Nyambura,linda.nyambura@example.com,"June-October, Bird watching, July",Female,54,1,2
+265,Farouk Koech,farouk.koech@example.com,"Night game drives, JuneOctober; DecemberMarch, safari",Male,21,1,0
+266,George Kiptoo,george.kiptoo@example.com,"Nature Walks, Genet, hiking",Male,67,2,1
+267,Susan Muthoni,susan.muthoni@example.com,"Birdwatching, June-Ocober, Hirola Antelope",Female,66,2,1
+268,Linda Onyango,linda.onyango@example.com,"June-October, Reticulated Giraffe, Camel safaris",Male,23,1,1
+269,Michael Mutiso,michael.mutiso@example.com,"Ostrich, August-December, Game Drives",Female,50,2,1
+270,Farida Kiptoo,farida.kiptoo@example.com,"December-March; July October, Elephant, Camping",Male,26,2,2
+271,Farida Kiptoo,farida.kiptoo@example.com,"Topi, June-October, Camel safaris",Male,60,2,1
+272,Alice Waweru,alice.waweru@example.com,"Guided walks, June-October; December-March, safari",Male,36,2,0
+273,Samuel Barasa,samuel.barasa@example.com,"Birdwatching, Hippo, hiking",Female,65,2,1
+274,Anne Kirimi,anne.kirimi@example.com,"July-October, Coastal Antelope, hiking",Male,31,1,2
+275,Michael Koech,michael.koech@example.com,"African Elephant, June-October; December-March, wildlife",Male,54,1,0
+276,Charles Nyambura,charles.nyambura@example.com,"June-October, Elephant, safari",Male,21,1,2
+277,Susan Kimani,susan.kimani@example.com,"Bird watching, June-October, July",Female,47,2,2
+278,Samuel Obiero,samuel.obiero@example.com,"Hirola Antelope, Game drives, hiking",Female,62,1,2
+279,Charles Nyambura,charles.nyambura@example.com,"June-October; December-March, Gazelle, Bird watching",Male,45,2,2
+280,Charles Mwangi,charles.mwangi@example.com,"June-October; December-March, Rothchild's Giraffe, Canopy Walk",Male,59,1,1
+281,Peter Onyango,peter.onyango@example.com,"June-October, Dugong, wildlife",Male,30,2,2
+282,George Kiptoo,george.kiptoo@example.com,"June-October, Bush Pig, Bird watching",Male,28,2,1
+283,Jane Barasa,jane.barasa@example.com,"Oryx, Game drives, July",Male,19,1,1
+284,Paul Kirimi,paul.kirimi@example.com,"Photography, June-October, hiking",Male,55,1,2
+285,Talia Waweru,talia.waweru@example.com,"June-October; January-March, African Elephant, Safaris",Female,19,1,0
+286,George Koech,george.koech@example.com,"Bird watching, June-October; December-March, African Elephant",Male,26,2,2
+287,Jane Obiero,jane.obiero@example.com,"Bird watching, Giraffe, June-October",Female,23,1,2
+288,Margaret Nyambura,margaret.nyambura@example.com,"Generuk, Night game drives, June-October; December-March",Male,33,1,1
+289,Paul Cheruiyot,paul.cheruiyot@example.com,"Photography safaris, June-October, wildlife",Male,35,2,1
+290,David Barasa,david.barasa@example.com,"Birdwatching, June-October; December-March, Grevy's Zebra",Female,60,2,1
+291,George Kiptoo,george.kiptoo@example.com,"Aadvark, June-October; December-March, hiking",Male,70,2,1
+292,Talia Kamau,talia.kamau@example.com,"June-October; December-March, Leopard, wildlife",Female,49,2,2
+293,Susan Wanjiku,susan.wanjiku@example.com,"Vulturine Guineafowl, June-October, Snorkeling and Scuba diving in coral reefs",Male,23,1,0
+294,Susan Okello,susan.okello@example.com,"June-October, Greater Kudu, Bird watching",Male,66,2,0
+295,George Waweru,george.waweru@example.com,"June-October; December-March, Cheetah, Game drives and guided walks",Male,33,1,0
+296,Robert Kirimi,robert.kirimi@example.com,"White Giraffe, June-October; December-March, Waterfall visits & natural pools",Female,68,1,0
+297,James Ochieng,james.ochieng@example.com,"Giraffe, JuneOctober; DecemberMarch, July",Female,65,1,1
+298,Linda Okello,linda.okello@example.com,"Night game drives, June-October; December-March, Hornbill",Female,40,1,2
+299,Charles Aisha,charles.aisha@example.com,"June-October; December-March, Bird watching, July",Female,50,2,1
+300,Rose Njeri,rose.njeri@example.com,"Photos & Videos, Buffalo, June-Ocober",Female,31,2,1
+301,Farida Leshoone,farida.leshoone@example.com,"June-October, Zebra, Nature Walks",Male,28,2,2
+302,Jane Kamau,jane.kamau@example.com,"Eland, June-October; December-March, hiking",Male,18,1,2
+303,Rose Wanjiku,rose.wanjiku@example.com,"Gravey's Zebra, June-October; December-March, Camping",Female,36,2,2
+304,Talia Kirimi,talia.kirimi@example.com,"Hyena, June-October, Photos & Videos",Female,68,1,1
+305,Alice Wanjiku,alice.wanjiku@example.com,"Hartlaub's Turaco, July-October, July",Male,52,1,0
+306,Grace Leshoone,grace.leshoone@example.com,"Pangolin, June-October, safari",Female,36,2,1
+307,Talia Aisha,talia.aisha@example.com,"Lesser Kudu, June-October; December-March, Carmel Rides",Female,31,2,1
+308,Linda Kimani,linda.kimani@example.com,"Night game drives, Elephant, wildlife",Female,26,2,2
+309,Alice Wanjiku,alice.wanjiku@example.com,"Sea Bird, Camping, safari",Male,37,2,1
+310,Lucy Nyambura,lucy.nyambura@example.com,"Lion, beach & bush experience, wildlife",Female,51,2,0
+311,Farouk Kirimi,farouk.kirimi@example.com,"Grevy's Zebra, June-October; December-March, Camping",Male,42,2,0
+312,Samuel Nyambura,samuel.nyambura@example.com,"JuneOctober; DecemberMarch, Elephant tracking & observation, hiking",Male,27,1,1
+313,Anne Kirimi,anne.kirimi@example.com,"Fishing, Grevy's Zebra, June-October",Female,28,1,2
+314,Rose Wanjiku,rose.wanjiku@example.com,"Shore Bird, July-October; December-March, July",Male,65,2,1
+315,Rose Waweru,rose.waweru@example.com,"June-October, Rangeland tours, Somali Ostrich",Male,26,2,0
+316,Lucy Obiero,lucy.obiero@example.com,"Hippo, June-October, hiking",Male,56,2,0
+317,George Barasa,george.barasa@example.com,"Cultural Tour, June-October; December-March, Grevy's Zebra",Female,65,2,1
+318,Susan Wanjiku,susan.wanjiku@example.com,"Birdwatching, Baboon, August-December",Male,37,2,0
+319,Samuel Mutiso,samuel.mutiso@example.com,"August-December, Grevy's Zebra, wildlife",Male,45,2,1
+320,Charles Otieno,charles.otieno@example.com,"Grassland Restoration Tours, June-October; December-March, Elephant",Female,49,2,0
+321,David Kimani,david.kimani@example.com,"Lion, June-October; December-March, July",Male,70,2,2
+322,Farida Ochieng,farida.ochieng@example.com,"June-October; December-March, Elephant, Game drives and guided walks",Male,49,2,0
+323,John Chebet,john.chebet@example.com,"Cheetah, June-October, hiking",Male,39,2,1
+324,Mary Wanjiku,mary.wanjiku@example.com,"June-October; December-March, Zebra, Camping",Female,52,1,1
+325,Farida Obiero,farida.obiero@example.com,"June-September, Elephant tracking, hiking",Male,29,1,2
+326,Farida Waweru,farida.waweru@example.com,"Birdwatching, June-October, Leopard",Female,32,1,0
+327,Jane Kamau,jane.kamau@example.com,"Camel safaris, Giraffe, June-October",Male,38,1,1
+328,David Kimani,david.kimani@example.com,"Birdwatching, June-September; December-February, Eland",Male,56,2,0
+329,Daniel Chebet,daniel.chebet@example.com,"Camping, Leopard, safari",Male,60,2,2
+330,George Cheruiyot,george.cheruiyot@example.com,"June-October, Buffalo, safari",Male,27,2,1
+331,Mary Kimani,mary.kimani@example.com,"July-October, Elephant, Landscape exploration",Male,63,1,2
+332,Michael Muthoni,michael.muthoni@example.com,"African Elephant, Camping, June-October",Male,70,2,1
+333,George Okello,george.okello@example.com,"de brazza's colobus monkey, Game drives, June-October",Female,52,2,0
+334,John Njeri,john.njeri@example.com,"June-October; November-May, Camel trekking, July",Male,21,2,1
+335,Rose Aisha,rose.aisha@example.com,"Night game drives, Grevy's Zebra, June-October",Male,20,2,2
+336,Michael Leshoone,michael.leshoone@example.com,"Hyena, Bird watching, December-March; July October",Female,47,2,1
+337,Lucy Onyango,lucy.onyango@example.com,"Avi-fauna, Game drives, June-October; November-May",Male,24,2,2
+338,Margaret Cheruiyot,margaret.cheruiyot@example.com,"June-October; December-March, Reticulated Giraffe, wildlife",Male,21,2,1
+339,Grace Chebet,grace.chebet@example.com,"June-October, Night game drives, July",Male,44,1,2
+340,Joseph Koech,joseph.koech@example.com,"June-October, Game drives, Giraffe",Female,23,1,0
+341,Susan Waweru,susan.waweru@example.com,"Retuculated Giraffe, Mangrove tours, hiking",Female,55,1,1
+342,Mary Leshoone,mary.leshoone@example.com,"Walking safaris, July-October, Hippo",Male,53,1,0
+343,Rose Koech,rose.koech@example.com,"Game drives, Elephant, July",Female,60,2,1
+344,James Kirimi,james.kirimi@example.com,"Beisa Orxy, Landscape exploration, June-September",Male,52,2,1
+345,Talia Njeri,talia.njeri@example.com,"Prawn, June-October, Cultural Tour",Female,58,1,0
+346,Paul Mwangi,paul.mwangi@example.com,"June-September; December-February, Lesser Kudu, Game drives",Female,25,2,2
+347,Mary Njeri,mary.njeri@example.com,"June-October; December-March, African Wild Dog, Walking safaris",Female,36,1,0
+348,Mary Korir,mary.korir@example.com,"June-October; December-March, Guided Safaris, Gerenuk",Female,65,1,0
+349,Anne Mwangi,anne.mwangi@example.com,"Bird watching, July-October, African Wild Dog",Female,67,2,1
+350,Jane Muthoni,jane.muthoni@example.com,"June-October; December-March, Sea Turtle, Snorkeling and Scuba diving in coral reefs",Female,59,1,2
+351,Farida Okello,farida.okello@example.com,"June-October, Lion, July",Female,62,2,2
+352,David Chebet,david.chebet@example.com,"June-October; December-March, Waterbuck, hiking",Male,20,1,0
+353,Charles Koech,charles.koech@example.com,"June-October, Swimming, safari",Female,28,2,0
+354,Lucy Kirimi,lucy.kirimi@example.com,"Hiking, July-October, wildlife",Male,69,1,2
+355,Anne Wanjiku,anne.wanjiku@example.com,"Grevy's Zebra, June-October; December-March, Camping",Female,22,1,0
+356,Talia Kirimi,talia.kirimi@example.com,"June-October, Reticulated Giraffe, Camel ridES",Male,45,1,1
+357,Paul Kirimi,paul.kirimi@example.com,"African Elephant, River safaris & canoe excursions, wildlife",Female,44,1,1
+358,John Barasa,john.barasa@example.com,"Cheetah, Game drives (both day and night), June-September",Female,48,2,0
+359,Margaret Nyambura,margaret.nyambura@example.com,"June-October, Bird watching, Hyena",Male,68,2,1
+360,Robert Kamau,robert.kamau@example.com,"June-October, Game Drives, Prawn",Male,58,2,2
+361,Catherine Chebet,catherine.chebet@example.com,"Turtle conservation and hatchling release experiences, Cheetah, June-October; December-March",Male,24,1,0
+362,George Koech,george.koech@example.com,"Nature Walks, June-October; December-March, Grant's Gazelle",Female,56,2,1
+363,Anne Kirimi,anne.kirimi@example.com,"Camping, June-September, hiking",Male,44,1,0
+364,Alice Nyambura,alice.nyambura@example.com,"June-September, Zebra, Forest hiking & trekking",Female,29,2,2
+365,Jane Okello,jane.okello@example.com,"Game Drives, Buffalo, June-October",Male,29,1,1
+366,Joseph Kiptoo,joseph.kiptoo@example.com,"Black Rhino, Birdwatching, July",Female,37,1,2
+367,Mary Waweru,mary.waweru@example.com,"Ostrich, June-September; December-February, safari",Male,29,1,0
+368,Margaret Nyambura,margaret.nyambura@example.com,"Walking safaris, Cheetah, hiking",Male,58,1,0
+369,Grace Chebet,grace.chebet@example.com,"June-October; December-March, Camping, Reticulated Giraffe",Male,41,2,1
+370,Daniel Onyango,daniel.onyango@example.com,"Cheetah, August-December, Birdwatching",Male,46,2,2
+371,John Wanjiku,john.wanjiku@example.com,"Elephant tracking, Grevy's Zebra, June-October",Female,29,2,0
+372,Farida Aisha,farida.aisha@example.com,"June-October, Night game drives, Pangolin",Male,49,1,2
+373,David Otieno,david.otieno@example.com,"June-October; December-March, Sea Bird, Game drives",Male,31,2,2
+374,Robert Korir,robert.korir@example.com,"Slow Safari, June-October, July",Male,31,1,1
+375,Anne Njeri,anne.njeri@example.com,"Walking safaris, Elephant, June-October; December-March",Male,46,1,2
+376,George Chebet,george.chebet@example.com,"Bush Buck, Birdwatching, June-October; November-May",Male,46,2,0
+377,John Waweru,john.waweru@example.com,"Gazelle, June-October; December-March, hiking",Male,47,2,0
+378,Anne Wanjiku,anne.wanjiku@example.com,"December-March; July October, Somali Ostrich, safari",Male,59,2,1
+379,John Mwangi,john.mwangi@example.com,"Cheetah, JuneOctober; DecemberMarch, Guided Safaris",Male,46,1,2
+380,Grace Kamau,grace.kamau@example.com,"Aadvark, Game drives, July",Female,36,2,0
+381,Lucy Kamau,lucy.kamau@example.com,"June-September, Bird watching, African Wild Dog",Female,63,2,0
+382,Mary Mwangi,mary.mwangi@example.com,"Dolphin, July-October, wildlife",Female,30,1,1
+383,George Kiptoo,george.kiptoo@example.com,"June-October, Photos & Videos, Buffalo",Male,30,2,2
+384,Alice Aisha,alice.aisha@example.com,"Giraffe, June-October; January-March, Elephant tracking & observation",Female,29,1,2
+385,Grace Mutiso,grace.mutiso@example.com,"Wild Dog, Bird watching, June-September; December-February",Female,33,2,2
+386,Charles Otieno,charles.otieno@example.com,"Photography, June-October, Lesser Kudu",Female,45,2,0
+387,James Mwangi,james.mwangi@example.com,"Lion, June-October; December-March, Birdwatching",Female,20,1,0
+388,James Kiptoo,james.kiptoo@example.com,"Leopard, June-October, Photoghraphic safaris",Female,56,1,1
+389,Joseph Wanjiku,joseph.wanjiku@example.com,"June-September, Elephant, safari",Female,64,2,0
+390,Mary Onyango,mary.onyango@example.com,"Lion, December-March; July October, hiking",Male,54,2,1
+391,Peter Korir,peter.korir@example.com,"June-October, de brazza's colobus monkey, Camping",Female,70,1,1
+392,George Kiptoo,george.kiptoo@example.com,"June-October, Somali Ostrich, safari",Male,41,2,2
+393,Lucy Aisha,lucy.aisha@example.com,"Gerenuk, Carmel Rides, wildlife",Female,47,2,1
+394,James Mwangi,james.mwangi@example.com,"Cheetah, beach & bush experience, June-October",Male,27,2,2
+395,Jane Obiero,jane.obiero@example.com,"June-Ocober, Grevy's Zebra, Camel ridES",Male,50,2,2
+396,Jane Kirimi,jane.kirimi@example.com,"June-October; December-March, Walking safaris, Leopard",Male,27,2,0
+397,Jane Kamau,jane.kamau@example.com,"Sea Bird, June-October; December-March, Guided Safaris",Male,23,2,0
+398,Lucy Kamau,lucy.kamau@example.com,"Rangeland tours, June-October; November-May, wildlife",Male,47,1,1
+399,Charles Leshoone,charles.leshoone@example.com,"Hare, Game Drives, June-October",Male,45,1,1
+400,Farouk Onyango,farouk.onyango@example.com,"Cheetah, Running, July",Male,58,2,1
+401,Lucy Okello,lucy.okello@example.com,"African Crowned Eagle, Landscape exploration, June-October",Female,37,1,1
+402,Farouk Waweru,farouk.waweru@example.com,"June-September, Game Drives, Grevy's Zebra",Male,45,2,0
+403,Rose Okello,rose.okello@example.com,"Sea Turtle, June-October; December-March, hiking",Female,24,1,1
+404,Talia Wanjiku,talia.wanjiku@example.com,"Grevy's Zebra, June-October, hiking",Female,39,1,2
+405,Jane Waweru,jane.waweru@example.com,"June-September; December-February, Camel safaris, Grevy's Zebra",Male,21,2,0
+406,Farouk Leshoone,farouk.leshoone@example.com,"Somali Ostrich, June-September; December-February, Community cultural tours",Male,34,2,2
+407,Robert Kamau,robert.kamau@example.com,"Carmel Rides, June-October; December-March, July",Male,49,2,1
+408,Mary Wanjiku,mary.wanjiku@example.com,"Lilac-breasted Roller, Walking safaris, safari",Male,36,2,0
+409,Farouk Obiero,farouk.obiero@example.com,"June-September; December-February, Bush Pig, Game drives",Male,55,2,2
+410,Lucy Mwangi,lucy.mwangi@example.com,"Giraffe, Bird watching, July",Male,47,1,0
+411,Alice Kimani,alice.kimani@example.com,"Game drives (both day and night), Waterbuck, June-October",Male,44,2,2
+412,Farida Nyambura,farida.nyambura@example.com,"Birdwatching, Lilac-breasted Roller, wildlife",Female,31,2,0
+413,Rose Cheruiyot,rose.cheruiyot@example.com,"Black Rhino, June-Ocober, July",Female,52,2,2
+414,Susan Cheruiyot,susan.cheruiyot@example.com,"June-September; December-February, Gerenuk, Photos & Videos",Female,33,1,2
+415,Michael Kiptoo,michael.kiptoo@example.com,"June-October, Sunbathing, Tana Red Monkey",Male,50,1,2
+416,Charles Otieno,charles.otieno@example.com,"Reticulated Giraffe, June-October; December-March, hiking",Male,32,2,0
+417,Paul Muthoni,paul.muthoni@example.com,"Birdwatching, June-October, safari",Male,69,2,2
+418,Grace Koech,grace.koech@example.com,"Pangolin, Nature Walks, hiking",Male,52,1,2
+419,Alice Aisha,alice.aisha@example.com,"June-October, Elephant tracking & observation, African Elephant",Male,66,2,1
+420,Grace Mutiso,grace.mutiso@example.com,"Bird watching, Shore Bird, July-October",Female,39,2,2
+421,Farida Njeri,farida.njeri@example.com,"Game drives, June-October, hiking",Male,23,2,1
+422,Daniel Muthoni,daniel.muthoni@example.com,"June-October; January-March, Grevy's Zebra, July",Female,19,1,0
+423,Lucy Aisha,lucy.aisha@example.com,"June-September, Lesser Kudu, hiking",Female,51,1,2
+424,Daniel Wanjiku,daniel.wanjiku@example.com,"Reticulated Giraffe, Game drives, June-September",Female,68,1,0
+425,Mary Muthoni,mary.muthoni@example.com,"Cheetah, July-October, hiking",Male,31,2,1
+426,Michael Barasa,michael.barasa@example.com,"June-October, Generuk, safari",Female,63,1,1
+427,Susan Okello,susan.okello@example.com,"July-October, Walking safaris, Cheetah",Female,47,1,0
+428,Susan Kamau,susan.kamau@example.com,"July-October; December-March, Game drives, July",Female,49,1,2
+429,Robert Kimani,robert.kimani@example.com,"Elephant tracking & observation, June-October, African Wild Dog",Male,66,1,0
+430,Jane Leshoone,jane.leshoone@example.com,"June-October, Camping, Buffalo",Female,37,1,1
+431,Paul Okello,paul.okello@example.com,"Camel trekking, Giraffe, June-October",Male,33,1,1
+432,James Obiero,james.obiero@example.com,"Hippo, Fishing, June-October",Female,35,2,2
+433,Alice Mwangi,alice.mwangi@example.com,"Sea Turtle, June-October; January-March, Bird watching",Female,24,2,1
+434,Peter Wanjiku,peter.wanjiku@example.com,"June-September, Turtle conservation and hatchling release experiences, Topi",Male,21,2,2
+435,Lucy Wanjiku,lucy.wanjiku@example.com,"July-October, Slow Safari, Grevy's Zebra",Male,29,1,2
+436,Farida Otieno,farida.otieno@example.com,"June-October; December-March, Camping, Lesser Kudu",Male,65,1,2
+437,Linda Wanjiku,linda.wanjiku@example.com,"Photography, July-October, African Wild Dog",Male,62,2,1
+438,John Muthoni,john.muthoni@example.com,"Hyena, Game Drives, June-October",Male,18,2,0
+439,Joseph Onyango,joseph.onyango@example.com,"Giraffe, June-October; November-May, wildlife",Female,38,2,0
+440,Lucy Wanjiku,lucy.wanjiku@example.com,"June-October, Camping, African Elephant",Female,23,1,1
+441,Catherine Kimani,catherine.kimani@example.com,"July-October; December-March, Lion, July",Male,39,2,0
+442,Elizabeth Koech,elizabeth.koech@example.com,"June-Ocober, Hyena, July",Female,19,1,0
+443,Charles Kiptoo,charles.kiptoo@example.com,"July-October, Eland, safari",Female,58,2,1
+444,Farouk Onyango,farouk.onyango@example.com,"Waterfall visits & natural pools, Narina Trogon, June-September",Female,20,1,0
+445,George Kirimi,george.kirimi@example.com,"Grevy's Zebra, December-March; July October, Guided walks",Male,58,2,1
+446,Rose Cheruiyot,rose.cheruiyot@example.com,"Camping, Somali Ostrich, June-October",Female,25,2,2
+447,David Obiero,david.obiero@example.com,"Slow Safari, Gazelle, June-September; January-February",Male,37,2,2
+448,Charles Kamau,charles.kamau@example.com,"Snorkeling and Diving in coral reefs, Greater Kudu, July-October",Female,39,1,0
+449,George Obiero,george.obiero@example.com,"Elephant, Birdwatching, June-September",Female,45,2,1
+450,Elizabeth Aisha,elizabeth.aisha@example.com,"Sea Bird, Fishing, June-September",Male,41,1,2
+451,David Barasa,david.barasa@example.com,"Waterfall visits & natural pools, July-October, Stork",Female,58,1,1
+452,Joseph Ochieng,joseph.ochieng@example.com,"Game drives (both day and night), June-October, safari",Male,37,2,1
+453,Rose Obiero,rose.obiero@example.com,"Camping, June-October; December-March, safari",Male,62,1,1
+454,Michael Mwangi,michael.mwangi@example.com,"Oryx, June-October, July",Male,40,2,0
+455,Paul Kamau,paul.kamau@example.com,"Crab, June-October; December-March, hiking",Male,33,1,2
+456,Michael Mutiso,michael.mutiso@example.com,"Camping, June-October; December-March, hiking",Female,70,1,0
+457,Robert Leshoone,robert.leshoone@example.com,"June-October, Warrior Games, safari",Female,47,2,1
+458,Joseph Wanjiku,joseph.wanjiku@example.com,"Nature walks, Sea Urchin, June-September; January-February",Female,20,1,2
+459,Grace Otieno,grace.otieno@example.com,"Camping, June-October, Somali bee-eater",Male,51,1,0
+460,Jane Kamau,jane.kamau@example.com,"Camping, de brazza's colobus monkey, June-September; January-February",Male,67,1,2
+461,James Okello,james.okello@example.com,"Vulturine Guineafowl, Game drives, July",Male,51,1,0
+462,Farida Nyambura,farida.nyambura@example.com,"Camel safaris, Gerenuk, safari",Female,43,1,1
+463,Farida Njeri,farida.njeri@example.com,"Elephant tracking, June-September; January-February, Bat-eared Fox",Male,62,1,2
+464,Margaret Koech,margaret.koech@example.com,"June-October, Fishing, hiking",Female,27,1,1
+465,Farouk Otieno,farouk.otieno@example.com,"Bird watching, June-September, Eland",Male,19,1,1
+466,Susan Onyango,susan.onyango@example.com,"June-October; December-March, African Elephant, Elephant tracking",Female,19,1,2
+467,Catherine Mutiso,catherine.mutiso@example.com,"Elephant, June-October; December-March, hiking",Male,60,2,2
+468,Lucy Otieno,lucy.otieno@example.com,"Buffalo, June-October; January-March, Bush Walks",Male,31,1,0
+469,Samuel Aisha,samuel.aisha@example.com,"Game drives, Gazelle, December-March; July October",Female,19,2,0
+470,Jane Leshoone,jane.leshoone@example.com,"Game drives, December-March; July October, wildlife",Male,64,2,1
+471,Robert Kiptoo,robert.kiptoo@example.com,"June-October, Night game drives, Lobster",Female,70,1,0
+472,Catherine Njeri,catherine.njeri@example.com,"June-October, Game drives, Eland",Female,37,2,2
+473,Linda Korir,linda.korir@example.com,"African Wild Dog, Camping, June-Ocober",Male,34,2,2
+474,George Kamau,george.kamau@example.com,"Cheetah, Turtle conservation and hatchling release experiences, June-September",Male,56,2,2
+475,Grace Muthoni,grace.muthoni@example.com,"June-October; November-May, Bush Buck, hiking",Female,58,1,1
+476,Mary Nyambura,mary.nyambura@example.com,"Photos & Videos, Elephant, July-October",Male,21,1,0
+477,Alice Aisha,alice.aisha@example.com,"Bush Buck, Camping, December-March; July October",Female,58,2,0
+478,Linda Koech,linda.koech@example.com,"Dugong, Camping, June-October; December-March",Male,38,2,0
+479,Joseph Wanjiku,joseph.wanjiku@example.com,"Guided walks, June-October; December-March, Cheetah",Female,31,2,0
+480,David Korir,david.korir@example.com,"Game drives, June-September, Eland",Female,55,2,0
+481,Susan Barasa,susan.barasa@example.com,"Outdoor gym, June-September, safari",Female,36,1,0
+482,Susan Mwangi,susan.mwangi@example.com,"June-October, Camping, Cheetah",Female,24,2,0
+483,Anne Kimani,anne.kimani@example.com,"River safaris & canoe excursions, June-October, Warthog",Male,37,1,1
+484,George Mutiso,george.mutiso@example.com,"Elephant tracking & observation, African Wild Dog, June-October; December-March",Female,52,2,0
+485,James Mwangi,james.mwangi@example.com,"Wild Dog, Game Drives, June-October",Female,66,1,0
+486,Linda Barasa,linda.barasa@example.com,"Sea Bird, July-October, Water skiing",Male,21,1,0
+487,Grace Mwangi,grace.mwangi@example.com,"Greater Kudu, Birdwatching, August-December",Male,34,1,1
+488,Grace Okello,grace.okello@example.com,"June-October; December-March, Game drives, Warthog",Male,69,1,0
+489,John Nyambura,john.nyambura@example.com,"Crocodile, Community cultural tours, hiking",Male,47,2,1
+490,Margaret Leshoone,margaret.leshoone@example.com,"Carmel Rides, Lion, hiking",Male,70,2,1
+491,Linda Barasa,linda.barasa@example.com,"June-September; December-February, Oryx, Camping",Female,65,2,1
+492,Alice Mwangi,alice.mwangi@example.com,"June-September, Classic Game Drives, wildlife",Female,48,2,2
+493,Anne Leshoone,anne.leshoone@example.com,"June-October, Game drives, Gerenuk",Male,24,2,0
+494,Margaret Mutiso,margaret.mutiso@example.com,"Oryx, JuneOctober; DecemberMarch, Birdwatching",Female,70,1,2
+495,Anne Koech,anne.koech@example.com,"Bird watching, June-October; November-May, Eland",Male,24,2,0
+496,Farouk Obiero,farouk.obiero@example.com,"June-October; December-March, Wild Dog, safari",Female,27,1,1
+497,John Barasa,john.barasa@example.com,"Bushbuck, Swimming, June-October; November-May",Female,45,2,1
+498,Jane Wanjiku,jane.wanjiku@example.com,"Buffalo, June-October; December-March, Nature Walks",Female,62,1,0
+499,James Mutiso,james.mutiso@example.com,"June-October; December-March, Zebra, July",Male,20,2,0
+500,Farouk Mutiso,farouk.mutiso@example.com,"December-March; July October, Lesser Kudu, July",Male,67,1,1
+501,Robert Mwangi,robert.mwangi@example.com,"June-October, Pelican, Bird watching",Female,66,2,0
+502,Michael Aisha,michael.aisha@example.com,"June-October, Generuk, wildlife",Female,30,2,0
+503,Alice Korir,alice.korir@example.com,"Camping, December-March; July October, Leopard",Female,41,1,2
+504,Grace Korir,grace.korir@example.com,"Sea Turtle, Fly camping, July",Male,58,1,1
+505,Rose Nyambura,rose.nyambura@example.com,"June-September; December-February, Carmel Rides, wildlife",Male,65,1,2
+506,Robert Leshoone,robert.leshoone@example.com,"June-October, Cheetah, hiking",Female,57,2,1
+507,Elizabeth Chebet,elizabeth.chebet@example.com,"Greater Kudu, July-October, wildlife",Male,44,2,2
+508,Farouk Mutiso,farouk.mutiso@example.com,"Grevy's Zebra, Safaris, wildlife",Female,27,2,0
+509,Farida Mwangi,farida.mwangi@example.com,"Lion, Game Drives, June-September; December-February",Female,59,1,0
+510,Rose Korir,rose.korir@example.com,"Birdwatching, Ostrich, safari",Female,30,1,1
+511,Paul Barasa,paul.barasa@example.com,"June-September, Gerenuk, Bird watching",Male,28,2,1
+512,Alice Kirimi,alice.kirimi@example.com,"June-October, Sea Turtle, July",Male,67,1,1
+513,Farouk Njeri,farouk.njeri@example.com,"Birdwatching, Narina Trogon, June-October",Male,33,1,2
+514,Talia Korir,talia.korir@example.com,"Lion, June-October, Boat cruises",Male,58,2,1
+515,Catherine Nyambura,catherine.nyambura@example.com,"Zebra, Camping, July",Male,62,1,0
+516,Talia Waweru,talia.waweru@example.com,"Birdwatching, African Wild Dog, June-October",Male,32,1,1
+517,Charles Kiptoo,charles.kiptoo@example.com,"Game drives, Lion, safari",Female,32,1,0
+518,Jane Leshoone,jane.leshoone@example.com,"Buffalo, June-October; January-March, July",Female,21,2,2
+519,John Nyambura,john.nyambura@example.com,"Bird watching, Sea Bird, December-March; July October",Female,55,1,0
+520,Robert Nyambura,robert.nyambura@example.com,"June-October; December-March, Game drives, Elephant",Female,61,2,0
+521,George Mwangi,george.mwangi@example.com,"June-October; December-March, Black Rhino, Fishing",Male,36,1,2
+522,Peter Ochieng,peter.ochieng@example.com,"June-September; January-February, Elephant, Photoghraphic safaris",Male,27,2,0
+523,Jane Okello,jane.okello@example.com,"Generuk, Camel trekking, June-October; November-May",Male,55,1,2
+524,Talia Mwangi,talia.mwangi@example.com,"Landscape exploration, June-October, hiking",Female,26,2,2
+525,Elizabeth Okello,elizabeth.okello@example.com,"Photos & Videos, July-October, Grevy's Zebra",Female,22,2,2
+526,Grace Leshoone,grace.leshoone@example.com,"Birdwatching, Reticulated Giraffe, June-Ocober",Female,32,1,0
+527,Peter Kiptoo,peter.kiptoo@example.com,"July-October, Buffalo, wildlife",Female,22,1,2
+528,Lucy Wanjiku,lucy.wanjiku@example.com,"June-September; December-February, Camping, Elephant",Female,69,2,1
+529,Margaret Waweru,margaret.waweru@example.com,"beach & bush experience, Ostrich, June-September",Male,47,1,0
+530,Alice Chebet,alice.chebet@example.com,"June-October, Bush Pig, Game Drives",Male,55,2,0
+531,Alice Mutiso,alice.mutiso@example.com,"June-October; December-March, Game drives, Wild Dog",Female,69,1,1
+532,James Onyango,james.onyango@example.com,"June-October, Game drives, wildlife",Female,66,2,1
+533,Talia Kiptoo,talia.kiptoo@example.com,"Pangolin, June-October, Game drives",Male,30,1,1
+534,Lucy Korir,lucy.korir@example.com,"June-October, Exclusive tented camp, hiking",Male,64,1,1
+535,Paul Kirimi,paul.kirimi@example.com,"Lobster, Birdwatching, June-October",Male,45,1,2
+536,Anne Mutiso,anne.mutiso@example.com,"Ostrich, Elephant tracking, June-October",Male,34,1,0
+537,Rose Korir,rose.korir@example.com,"Sea Bird, June-October; December-March, Walking safaris",Male,58,2,0
+538,Lucy Chebet,lucy.chebet@example.com,"June-October, Game Drives, wildlife",Female,25,2,1
+539,Alice Barasa,alice.barasa@example.com,"June-October, Camping, hiking",Female,67,1,2
+540,Samuel Chebet,samuel.chebet@example.com,"Eland, June-October; December-March, wildlife",Male,53,2,2
+541,Talia Ochieng,talia.ochieng@example.com,"Hyena, Camping, safari",Male,42,1,1
+542,David Mwangi,david.mwangi@example.com,"June-September, Hyena, Camel ridES",Male,65,2,1
+543,Farida Korir,farida.korir@example.com,"June-October; November-May, Nature Walks, safari",Male,23,2,1
+544,Margaret Waweru,margaret.waweru@example.com,"Prawn, Camping, June-September",Female,43,1,1
+545,Joseph Aisha,joseph.aisha@example.com,"Night game drives, Zebra, June-October; November-May",Female,46,2,2
+546,Linda Mutiso,linda.mutiso@example.com,"June-September, Photos & Videos, Greater Kudu",Female,51,1,0
+547,Talia Chebet,talia.chebet@example.com,"Game drives, June-October, Grevy's Zebra",Male,22,1,2
+548,Paul Korir,paul.korir@example.com,"June-October, Birdwatching, wildlife",Male,55,1,0
+549,Rose Leshoone,rose.leshoone@example.com,"Oryx, Game drives, hiking",Female,54,1,0
+550,Grace Mwangi,grace.mwangi@example.com,"Hiking, December-March; July October, Waterbuck",Male,20,1,0
+551,Linda Kimani,linda.kimani@example.com,"beach & bush experience, Lion, hiking",Female,18,2,2
+552,Farouk Okello,farouk.okello@example.com,"River safaris & canoe excursions, June-October, Elephant",Female,18,2,1
+553,Robert Aisha,robert.aisha@example.com,"July-October; December-March, Birdwatching & photography safaris, Greater Kudu",Male,52,1,1
+554,Paul Obiero,paul.obiero@example.com,"Game Drives, Buffalo, June-Ocober",Female,67,1,2
+555,Susan Onyango,susan.onyango@example.com,"June-October; December-March, Rangeland tours, wildlife",Female,32,1,2
+556,Charles Chebet,charles.chebet@example.com,"Landscape exploration, Lesser Kudu, June-October; November-May",Female,45,1,0
+557,Peter Njeri,peter.njeri@example.com,"June-Ocober, Snorkeling and Scuba diving in coral reefs, Giraffe",Female,47,2,2
+558,Talia Ochieng,talia.ochieng@example.com,"June-September, Lesser Kudu, Game drives",Female,51,2,0
+559,Catherine Nyambura,catherine.nyambura@example.com,"Bird watching, August-December, Giraffe",Female,21,1,2
+560,John Njeri,john.njeri@example.com,"December-March; July October, Warthog, Photos & Videos",Male,68,1,1
+561,Jane Okello,jane.okello@example.com,"Wildlife tracking, Reticulated Giraffe, hiking",Female,38,2,1
+562,Michael Cheruiyot,michael.cheruiyot@example.com,"July-October, Birdwatching, hiking",Male,47,1,1
+563,Catherine Okello,catherine.okello@example.com,"Warthog, Elephant tracking & observation, December-March; July October",Male,66,2,2
+564,Linda Nyambura,linda.nyambura@example.com,"Night game drives, June-October, Grant's Gazelle",Male,54,2,0
+565,Joseph Ochieng,joseph.ochieng@example.com,"Bird watching, June-October; December-March, Grevy's Zebra",Male,65,2,1
+566,Farida Cheruiyot,farida.cheruiyot@example.com,"Elephant, Birdwatching, June-October; January-March",Male,30,2,0
+567,John Kirimi,john.kirimi@example.com,"June-October; December-March, Lion, Canopy Walk",Male,54,2,1
+568,Anne Ochieng,anne.ochieng@example.com,"Carmel Rides, Grevy's Zebra, hiking",Male,55,2,0
+569,Farouk Wanjiku,farouk.wanjiku@example.com,"Grevy's Zebra, June-October; December-March, Bird watching",Male,44,2,2
+570,Farouk Onyango,farouk.onyango@example.com,"June-October; December-March, Zebra, hiking",Female,47,2,2
+571,Samuel Obiero,samuel.obiero@example.com,"Boat cruises, Gravey's Zebra, July",Male,22,2,0
+572,John Obiero,john.obiero@example.com,"June-October, Bat-eared Fox, wildlife",Male,38,2,2
+573,Anne Cheruiyot,anne.cheruiyot@example.com,"June-October; December-March, Eland, wildlife",Male,61,2,0
+574,Farouk Cheruiyot,farouk.cheruiyot@example.com,"Boat cruises, June-October, Gazelle",Female,54,1,2
+575,Robert Okello,robert.okello@example.com,"JuneOctober; DecemberMarch, Camel trekking, Crab",Female,40,1,2
+576,Alice Koech,alice.koech@example.com,"Game Drives, June-October, wildlife",Male,52,2,0
+577,Paul Chebet,paul.chebet@example.com,"Lesser Kudu, Elephant tracking, July",Male,35,2,1
+578,Daniel Kirimi,daniel.kirimi@example.com,"Topi, Exclusive tented camp, June-October",Female,29,2,1
+579,Catherine Njeri,catherine.njeri@example.com,"African Wild Dog, June-Ocober, safari",Male,52,2,1
+580,Peter Kiptoo,peter.kiptoo@example.com,"Camel ridES, Genet, safari",Female,47,1,0
+581,Lucy Cheruiyot,lucy.cheruiyot@example.com,"Grevy's Zebra, Carbon Project Insights, safari",Female,52,1,1
+582,Lucy Aisha,lucy.aisha@example.com,"Bird watching, Buffalo, June-September; January-February",Female,30,2,2
+583,Michael Mutiso,michael.mutiso@example.com,"Nature Walks, June-October; December-March, Sea Turtle",Male,53,1,1
+584,Catherine Kirimi,catherine.kirimi@example.com,"Eland, Camel trekking, June-September; December-February",Male,24,1,2
+585,Robert Otieno,robert.otieno@example.com,"June-September; January-February, Baboon, safari",Female,53,2,1
+586,Talia Otieno,talia.otieno@example.com,"Reticulated Giraffe, Landscape exploration, July-October; December-March",Female,38,1,1
+587,Daniel Kiptoo,daniel.kiptoo@example.com,"Game drives (both day and night), June-Ocober, July",Male,47,2,0
+588,Elizabeth Mutiso,elizabeth.mutiso@example.com,"June-October, Game drives and guided walks, safari",Female,70,1,2
+589,Susan Ochieng,susan.ochieng@example.com,"Sea Urchin, Birdwatching, June-September; December-February",Female,30,2,2
+590,Susan Cheruiyot,susan.cheruiyot@example.com,"Reticulated Giraffe, August-December, hiking",Female,54,1,2
+591,Elizabeth Mwangi,elizabeth.mwangi@example.com,"June-October, Camping, Zebra",Female,65,1,1
+592,Margaret Korir,margaret.korir@example.com,"June-October, Camel trekking, Avi-fauna",Male,49,2,1
+593,Robert Kiptoo,robert.kiptoo@example.com,"June-September, Night game drives, Hippo",Male,42,1,0
+594,Paul Kamau,paul.kamau@example.com,"Elephant, June-October; December-March, Boat cruises",Female,31,1,0
+595,James Mutiso,james.mutiso@example.com,"June-October; December-March, Walking safaris, July",Male,59,1,0
+596,Anne Koech,anne.koech@example.com,"Common Zebra, Waterfall visits & natural pools, June-October",Female,24,1,1
+597,Peter Wanjiku,peter.wanjiku@example.com,"June-September; December-February, African Wild Dog, Camping",Male,37,1,0
+598,Mary Barasa,mary.barasa@example.com,"June-October; December-March, Bird watching, Reticulated Giraffe",Female,61,2,2
+599,Mary Mwangi,mary.mwangi@example.com,"June-October, Generuk, Elephant tracking & observation",Female,34,1,0
+600,Catherine Muthoni,catherine.muthoni@example.com,"Hyena, Birdwatching & photography safaris, safari",Male,31,2,1
+601,Anne Ochieng,anne.ochieng@example.com,"June-October, Bush Walks, Elephant",Female,56,1,0
+602,George Muthoni,george.muthoni@example.com,"June-October, Lesser Kudu, Carmel Rides",Male,26,1,2
+603,Margaret Cheruiyot,margaret.cheruiyot@example.com,"June-September, Hirola, Helicopter excursions",Female,21,2,2
+604,Anne Nyambura,anne.nyambura@example.com,"December-March; July October, Camel ridES, safari",Female,41,2,2
+605,Peter Muthoni,peter.muthoni@example.com,"Bird watching, JuneOctober; DecemberMarch, July",Female,30,2,1
+606,John Barasa,john.barasa@example.com,"June-September, Grassland Restoration Tours, Grevy's Zebra",Male,43,2,2
+607,David Ochieng,david.ochieng@example.com,"Dugong, Fishing, July",Male,34,1,0
+608,Grace Onyango,grace.onyango@example.com,"Reticulated Giraffe, Bird watching, June-October; December-March",Male,56,1,0
+609,Michael Mutiso,michael.mutiso@example.com,"Photography, June-October, Grevy's Zebra",Female,70,2,2
+610,Rose Barasa,rose.barasa@example.com,"June-October; December-March, Giraffe, Game Drives",Male,24,1,1
+611,Mary Kiptoo,mary.kiptoo@example.com,"de brazza's colobus monkey, July-October, wildlife",Female,68,2,2
+612,Farida Kamau,farida.kamau@example.com,"Game Drives, June-October, Buffalo",Female,41,2,0
+613,Samuel Korir,samuel.korir@example.com,"Lesser Kudu, December-March; July October, Birdwatching",Female,21,2,0
+614,Mary Koech,mary.koech@example.com,"African Wild Dog, Camping, June-September; December-February",Female,41,2,2
+615,Robert Waweru,robert.waweru@example.com,"Giraffe, Bush Walks, July-October",Male,28,1,1
+616,Michael Otieno,michael.otieno@example.com,"Eland, August-December, Birdwatching",Female,40,1,0
+617,Elizabeth Korir,elizabeth.korir@example.com,"Photoghraphic safaris, Hyena, June-October",Female,41,2,1
+618,Talia Obiero,talia.obiero@example.com,"Game drives, Giraffe, June-October",Female,68,1,2
+619,John Kimani,john.kimani@example.com,"Outdoor gym, Gravey's Zebra, June-October",Male,40,1,0
+620,Margaret Chebet,margaret.chebet@example.com,"Classic Game Drives, Buffalo, June-October; December-March",Female,70,2,0
+621,Grace Muthoni,grace.muthoni@example.com,"Giraffe, Game drives, July",Male,45,2,0
+622,Grace Kiptoo,grace.kiptoo@example.com,"Birdwatching, Elephant, June-October",Female,64,2,0
+623,Peter Korir,peter.korir@example.com,"Nature walks, June-October; December-March, July",Female,45,1,0
+624,David Muthoni,david.muthoni@example.com,"Game drives, Grevy's Zebra, safari",Female,36,1,0
+625,Margaret Muthoni,margaret.muthoni@example.com,"June-October; December-March, Community cultural tours, Rothchild's Giraffe",Female,31,1,2
+626,Margaret Korir,margaret.korir@example.com,"Grant's Gazelle, June-October, Carmel Rides",Female,65,2,0
+627,Talia Kimani,talia.kimani@example.com,"Ostrich, June-October; December-March, Guided walks",Female,35,2,0
+628,Catherine Onyango,catherine.onyango@example.com,"Camping, July-October; December-March, Zebra",Female,25,1,2
+629,George Waweru,george.waweru@example.com,"Gerenuk, June-October, Bird watching",Female,33,2,0
+630,Alice Ochieng,alice.ochieng@example.com,"Aadvark, Birdwatching, hiking",Male,44,1,0
+631,David Chebet,david.chebet@example.com,"Ostrich, December-March; July October, Fishing",Female,49,1,2
+632,Susan Kirimi,susan.kirimi@example.com,"June-September, Lobster, wildlife",Female,70,1,0
+633,Elizabeth Chebet,elizabeth.chebet@example.com,"July-October, Game drives, safari",Male,44,2,0
+634,Farouk Nyambura,farouk.nyambura@example.com,"Guided walks, Beisa Orxy, wildlife",Male,68,2,2
+635,Talia Okello,talia.okello@example.com,"Classic Game Drives, African Elephant, June-Ocober",Male,58,1,0
+636,Alice Onyango,alice.onyango@example.com,"July-October, Coastal Antelope, Birdwatching",Female,45,2,2
+637,Rose Kamau,rose.kamau@example.com,"Beisa Oryx, JuneOctober; DecemberMarch, safari",Male,62,1,0
+638,Paul Obiero,paul.obiero@example.com,"Zebra, June-October, July",Male,58,2,0
+639,Elizabeth Mutiso,elizabeth.mutiso@example.com,"Lion, Photos & Videos, June-October; December-March",Female,25,1,2
+640,Charles Mutiso,charles.mutiso@example.com,"Lion, June-September; January-February, Guided walks",Male,34,1,1
+641,Elizabeth Onyango,elizabeth.onyango@example.com,"African Wild Dog, Carmel Rides, wildlife",Female,24,2,2
+642,David Kiptoo,david.kiptoo@example.com,"June-October; December-March, Greater Kudu, safari",Female,24,1,1
+643,Catherine Mutiso,catherine.mutiso@example.com,"Ostrich, Photoghraphic safaris, JuneOctober; DecemberMarch",Female,19,1,1
+644,David Ochieng,david.ochieng@example.com,"Game Drives, June-October, Orxy",Male,29,1,0
+645,Grace Chebet,grace.chebet@example.com,"June-October; December-March, Giraffe, Game drives",Male,18,1,2
+646,Rose Koech,rose.koech@example.com,"June-October; December-March, Elephant, July",Female,61,1,1
+647,Alice Otieno,alice.otieno@example.com,"June-October, Grevy's Zebra, Spa treatments",Male,29,2,1
+648,Talia Njeri,talia.njeri@example.com,"June-October, Birdwatching, Elephant",Male,39,2,1
+649,George Muthoni,george.muthoni@example.com,"Reticulated Giraffe, June-October; December-March, Game drives",Male,64,2,1
+650,Rose Koech,rose.koech@example.com,"Lion, Bird watching, July",Male,23,2,2
+651,Grace Barasa,grace.barasa@example.com,"Game Drives, Cheetah, June-September",Male,63,2,0
+652,Susan Cheruiyot,susan.cheruiyot@example.com,"June-October, Lion, Carbon Project Insights",Male,61,2,0
+653,James Kiptoo,james.kiptoo@example.com,"Prawn, August-December, Night game drives",Male,69,2,1
+654,Mary Obiero,mary.obiero@example.com,"Guided walks, Zebra, July",Female,59,2,0
+655,Talia Chebet,talia.chebet@example.com,"June-October, Impala, hiking",Male,66,1,1
+656,Mary Ochieng,mary.ochieng@example.com,"Camping, June-October, Elephant",Male,52,1,0
+657,Michael Kiptoo,michael.kiptoo@example.com,"June-September, Elephant, July",Male,64,1,0
+658,Rose Mutiso,rose.mutiso@example.com,"Camping, June-September, Hare",Female,38,1,2
+659,Lucy Ochieng,lucy.ochieng@example.com,"Elephant, June-October; January-March, Game drives",Male,33,2,1
+660,James Mwangi,james.mwangi@example.com,"cultural safaris, July-October, Shore Bird",Male,68,2,2
+661,Linda Kimani,linda.kimani@example.com,"Bird watching, Impala, hiking",Female,32,2,0
+662,Daniel Wanjiku,daniel.wanjiku@example.com,"June-September; December-February, Snorkeling and Diving in coral reefs, safari",Female,19,2,1
+663,Rose Njeri,rose.njeri@example.com,"Somali Ostrich, Exclusive tented camp, July",Female,46,1,1
+664,Samuel Waweru,samuel.waweru@example.com,"Generuk, June-September, Bird watching",Female,61,2,1
+665,Catherine Kamau,catherine.kamau@example.com,"Game drives, June-October, Zebra",Female,56,1,1
+666,George Kirimi,george.kirimi@example.com,"Baboon, Game drives, June-September; December-February",Male,29,1,1
+667,Mary Ochieng,mary.ochieng@example.com,"Camping, June-October; December-March, wildlife",Male,38,2,1
+668,Lucy Koech,lucy.koech@example.com,"December-March; July October, Guided walks, Elephant",Female,36,2,0
+669,Robert Njeri,robert.njeri@example.com,"Game Drives, June-October, Giraffe",Female,64,2,1
+670,Catherine Leshoone,catherine.leshoone@example.com,"Baboon, Photoghraphic safaris, safari",Female,18,1,0
+671,Michael Korir,michael.korir@example.com,"Elephant, June-October; December-March, hiking",Male,45,2,2
+672,David Nyambura,david.nyambura@example.com,"Birdwatching, July-October; December-March, hiking",Female,62,2,0
+673,Rose Okello,rose.okello@example.com,"June-October, Retuculated Giraffe, Game drives",Male,64,2,2
+674,Joseph Obiero,joseph.obiero@example.com,"Common Zebra, December-March; July October, hiking",Male,60,1,1
+675,James Kirimi,james.kirimi@example.com,"Reticulated Giraffe, Camping, June-Ocober",Male,23,2,0
+676,Linda Mwangi,linda.mwangi@example.com,"Wildlife tracking, Greater Kudu, hiking",Female,36,2,0
+677,David Kamau,david.kamau@example.com,"Zebra, Night game drives, June-October; November-May",Male,20,2,0
+678,Michael Nyambura,michael.nyambura@example.com,"Buffalo, Game Drives, July",Male,23,2,2
+679,Jane Koech,jane.koech@example.com,"Grevy's Zebra, Camping, June-October",Female,53,2,1
+680,Catherine Leshoone,catherine.leshoone@example.com,"African Wild Dog, Nature Walks, JuneOctober; DecemberMarch",Female,55,1,0
+681,Farouk Mutiso,farouk.mutiso@example.com,"Elephant, Walking safaris, June-October",Female,59,1,2
+682,Joseph Kimani,joseph.kimani@example.com,"Carbon Project Insights, Ostrich, June-October",Male,19,2,0
+683,Mary Kamau,mary.kamau@example.com,"Aadvark, June-October; December-March, Walking safaris",Female,24,1,0
+684,Robert Barasa,robert.barasa@example.com,"June-October; January-March, Beisa Oryx, cultural safaris",Female,20,1,0
+685,Margaret Leshoone,margaret.leshoone@example.com,"Camping, Buffalo, July",Male,58,1,0
+686,Farida Kirimi,farida.kirimi@example.com,"Bird watching, August-December, Buffalo",Female,37,2,2
+687,Margaret Okello,margaret.okello@example.com,"June-October, Photos & Videos, July",Male,64,1,1
+688,Linda Nyambura,linda.nyambura@example.com,"Stork, June-October; December-March, July",Male,26,2,1
+689,Lucy Cheruiyot,lucy.cheruiyot@example.com,"June-October; December-March, Vervet Monkey, Bird watching",Female,36,1,0
+690,Talia Barasa,talia.barasa@example.com,"Camel safaris, June-October, hiking",Male,38,2,2
+691,Lucy Wanjiku,lucy.wanjiku@example.com,"Honey hunting, June-September; January-February, Crocodile",Male,44,1,1
+692,George Chebet,george.chebet@example.com,"Photoghraphic safaris, Buffalo, wildlife",Male,40,2,1
+693,Elizabeth Kiptoo,elizabeth.kiptoo@example.com,"Spa treatments, December-March; July October, wildlife",Male,59,2,0
+694,George Obiero,george.obiero@example.com,"June-October; December-March, Fishing, wildlife",Male,24,1,0
+695,Peter Muthoni,peter.muthoni@example.com,"Elephant, Game drives, December-March; July October",Male,21,2,2
+696,Anne Kirimi,anne.kirimi@example.com,"July-October; December-March, Orxy, safari",Male,51,1,1
+697,Samuel Muthoni,samuel.muthoni@example.com,"Somali Ostrich, Classic Game Drives, hiking",Female,58,1,0
+698,Grace Aisha,grace.aisha@example.com,"Rangeland tours, June-October; December-March, Beisa Orxy",Female,43,1,2
+699,Farida Kamau,farida.kamau@example.com,"June-October, Grevy's Zebra, hiking",Female,60,2,2
+700,Farida Otieno,farida.otieno@example.com,"Generuk, June-October, Guided walks",Female,19,1,2
+701,Susan Aisha,susan.aisha@example.com,"Grevy's Zebra, Photography safaris, June-October; December-March",Male,47,2,1
+702,Talia Wanjiku,talia.wanjiku@example.com,"June-October; January-March, Hornbill, Bird watching",Female,36,1,1
+703,John Koech,john.koech@example.com,"June-September; December-February, Buffalo, wildlife",Male,56,2,1
+704,Grace Mwangi,grace.mwangi@example.com,"Lion, Sunbathing, July",Male,70,2,2
+705,James Koech,james.koech@example.com,"Lion, Guided walks, June-September; January-February",Male,67,1,2
+706,Jane Wanjiku,jane.wanjiku@example.com,"Hyena, Game drives, wildlife",Female,18,2,0
+707,Farida Kimani,farida.kimani@example.com,"Cheetah, Game drives, hiking",Female,31,2,0
+708,George Muthoni,george.muthoni@example.com,"June-October, Elephant, Camping",Male,32,1,1
+709,Peter Ochieng,peter.ochieng@example.com,"Carmel Rides, Sea Turtle, hiking",Male,64,2,1
+710,Paul Leshoone,paul.leshoone@example.com,"June-September, Wild Dog, hiking",Male,46,2,0
+711,John Kimani,john.kimani@example.com,"Elephant, June-October; December-March, Hiking",Female,35,2,1
+712,Joseph Wanjiku,joseph.wanjiku@example.com,"Bird watching, Beisa Orxy, hiking",Female,48,2,0
+713,John Koech,john.koech@example.com,"Guided walks, June-October, wildlife",Male,40,2,0
+714,Lucy Cheruiyot,lucy.cheruiyot@example.com,"Grevy's Zebra, June-October; November-May, Birdwatching",Male,67,1,0
+715,Paul Kirimi,paul.kirimi@example.com,"beach & bush experience, June-October; January-March, July",Female,60,1,2
+716,Robert Wanjiku,robert.wanjiku@example.com,"Turtle conservation and hatchling release experiences, Grant's Gazelle, safari",Female,52,2,1
+717,Farouk Kiptoo,farouk.kiptoo@example.com,"Hippo, River safaris & canoe excursions, June-September; December-February",Male,53,2,2
+718,Paul Cheruiyot,paul.cheruiyot@example.com,"Giraffe, June-October; December-March, Community cultural tours",Male,65,2,1
+719,Paul Korir,paul.korir@example.com,"Camping, Elephant, June-October",Female,40,2,2
+720,Michael Mwangi,michael.mwangi@example.com,"Game drives, Eland, June-October; November-May",Male,19,1,1
+721,Daniel Barasa,daniel.barasa@example.com,"June-October, Reef Fish, Landscape exploration",Male,62,2,1
+722,Joseph Chebet,joseph.chebet@example.com,"Photoghraphic safaris, June-September, Grevy's Zebra",Female,49,1,0
+723,Peter Onyango,peter.onyango@example.com,"Elephant, Waterfall visits & natural pools, June-October; December-March",Male,50,1,2
+724,George Ochieng,george.ochieng@example.com,"Zebra, Canopy Walk, JuneOctober; DecemberMarch",Male,27,2,2
+725,Grace Koech,grace.koech@example.com,"Bird watching, Pelican, hiking",Female,40,1,1
+726,Jane Mwangi,jane.mwangi@example.com,"Nature Walks, July-October, Common Zebra",Female,31,2,2
+727,James Muthoni,james.muthoni@example.com,"June-September, Hiking, Buffalo",Female,21,1,1
+728,Anne Okello,anne.okello@example.com,"Bird watching, Waterbuck, June-Ocober",Female,30,2,1
+729,Alice Okello,alice.okello@example.com,"Camel ridES, June-October, Zebra",Male,58,2,0
+730,Charles Koech,charles.koech@example.com,"Camping, Secretary Bird, June-October",Male,61,1,1
+731,Mary Aisha,mary.aisha@example.com,"June-October, Lion, Carmel Rides",Female,43,2,2
+732,Alice Njeri,alice.njeri@example.com,"June-September; January-February, River safaris & canoe excursions, wildlife",Female,65,2,0
+733,Farida Koech,farida.koech@example.com,"December-March; July October, Lion, July",Male,30,1,1
+734,Paul Korir,paul.korir@example.com,"Game drives, Tana Red Monkey, safari",Male,47,2,0
+735,David Mwangi,david.mwangi@example.com,"Game drives, Orxy, December-March; July October",Female,66,1,0
+736,Farida Nyambura,farida.nyambura@example.com,"Fishing, June-October, Ostrich",Male,30,1,1
+737,Paul Waweru,paul.waweru@example.com,"Eland, June-October; December-March, safari",Female,39,1,2
+738,Alice Chebet,alice.chebet@example.com,"June-October; December-March, Fishing, Leopard",Male,38,1,1
+739,Catherine Njeri,catherine.njeri@example.com,"June-October, Guided walks, Grevy's Zebra",Male,23,2,1
+740,Margaret Chebet,margaret.chebet@example.com,"Gazelle, Bird watching, hiking",Male,38,1,1
+741,Susan Wanjiku,susan.wanjiku@example.com,"June-October, Birdwatching, wildlife",Female,49,1,1
+742,Jane Okello,jane.okello@example.com,"Ostrich, June-October; December-March, Elephant tracking",Male,50,2,1
+743,Peter Muthoni,peter.muthoni@example.com,"Lion, Camping, June-October; December-March",Female,21,1,2
+744,Mary Obiero,mary.obiero@example.com,"August-December, Game drives (both day and night), hiking",Male,37,1,0
+745,Daniel Koech,daniel.koech@example.com,"Game Drives, June-Ocober, Lion",Female,34,1,2
+746,Talia Nyambura,talia.nyambura@example.com,"Buffalo, Game drives and guided walks, June-October",Male,67,2,1
+747,Robert Otieno,robert.otieno@example.com,"June-October; December-March, Greater Kudu, Elephant tracking & observation",Female,61,1,0
+748,George Leshoone,george.leshoone@example.com,"Nature Walks, Grevy's Zebra, July-October; December-March",Female,48,2,0
+749,James Otieno,james.otieno@example.com,"Leopard, June-September, beach & bush experience",Male,39,1,0
+750,Linda Koech,linda.koech@example.com,"Game drives, Generuk, June-October; November-May",Female,66,1,2
+751,Michael Waweru,michael.waweru@example.com,"Gerenuk, Camel trekking, June-October; December-March",Male,46,1,2
+752,Lucy Nyambura,lucy.nyambura@example.com,"Dugong, June-October; December-March, Birdwatching",Male,29,1,2
+753,Michael Nyambura,michael.nyambura@example.com,"June-Ocober, Giraffe, Birdwatching",Female,47,2,1
+754,Robert Okello,robert.okello@example.com,"June-October, Hiking, Lesser Kudu",Male,27,2,2
+755,Samuel Waweru,samuel.waweru@example.com,"June-October; December-March, Game drives, Elephant",Male,46,2,2
+756,Lucy Kimani,lucy.kimani@example.com,"Generuk, Night game drives, June-October",Male,38,1,2
+757,Catherine Otieno,catherine.otieno@example.com,"Grevy's Zebra, Mangrove canoe excursions, wildlife",Female,31,1,0
+758,Samuel Ochieng,samuel.ochieng@example.com,"June-October; December-March, Safaris, Eland",Male,39,2,0
+759,Daniel Korir,daniel.korir@example.com,"July-October, Buffalo, Elephant tracking",Male,41,2,1
+760,Grace Kimani,grace.kimani@example.com,"Crocodile, Camel safaris, July",Male,25,1,0
+761,Peter Wanjiku,peter.wanjiku@example.com,"Buffalo, Snorkeling and Diving in coral reefs, June-October; December-March",Female,68,2,1
+762,Catherine Aisha,catherine.aisha@example.com,"June-September, Gravey's Zebra, safari",Female,55,2,0
+763,Paul Barasa,paul.barasa@example.com,"Oryx, June-September, Water skiing",Female,36,1,1
+764,Elizabeth Cheruiyot,elizabeth.cheruiyot@example.com,"June-October; December-March, Elephant, July",Male,49,2,1
+765,George Mwangi,george.mwangi@example.com,"Somali Ostrich, June-October; January-March, Bird watching",Female,47,2,0
+766,Farida Muthoni,farida.muthoni@example.com,"Hippo, Canopy Walk, June-September",Male,35,1,0
+767,Talia Kamau,talia.kamau@example.com,"Antelope, August-December, safari",Female,31,2,2
+768,Charles Ochieng,charles.ochieng@example.com,"Game drives, Giraffe, June-October",Male,61,1,2
+769,Anne Mutiso,anne.mutiso@example.com,"Photos & Videos, June-October; December-March, Generuk",Female,27,2,1
+770,Farouk Barasa,farouk.barasa@example.com,"Hippo, June-October; December-March, safari",Female,29,2,1
+771,Linda Otieno,linda.otieno@example.com,"Butterfly, Game drives, June-October; December-March",Male,25,1,1
+772,Samuel Leshoone,samuel.leshoone@example.com,"Game drives, June-October; December-March, Baboon",Male,20,1,0
+773,John Mutiso,john.mutiso@example.com,"Buffalo, Safaris, July",Male,59,1,0
+774,Grace Otieno,grace.otieno@example.com,"June-September; January-February, Generuk, wildlife",Female,69,1,2
+775,Farida Ochieng,farida.ochieng@example.com,"Grevy's Zebra, June-September, Guided walks",Female,43,2,0
+776,Anne Korir,anne.korir@example.com,"June-October; December-March, Elephant, Community cultural tours",Female,48,2,1
+777,Daniel Cheruiyot,daniel.cheruiyot@example.com,"July-October, Game drives, hiking",Male,41,1,2
+778,Farida Mwangi,farida.mwangi@example.com,"June-October, Hirola, Camping",Female,65,1,0
+779,Charles Okello,charles.okello@example.com,"Warthog, June-September, beach & bush experience",Female,20,2,1
+780,Farouk Waweru,farouk.waweru@example.com,"Game Drives, June-October, Dugong",Female,32,2,0
+781,Margaret Wanjiku,margaret.wanjiku@example.com,"Carbon Project Insights, Elephant, June-October; December-March",Female,33,1,0
+782,Susan Koech,susan.koech@example.com,"Reticulated Giraffe, Guided Safaris, July",Female,70,1,0
+783,Daniel Okello,daniel.okello@example.com,"Grevy's Zebra, Birdwatching, July",Female,31,1,1
+784,Mary Waweru,mary.waweru@example.com,"June-October; December-March, Buffalo, Camping",Male,42,2,1
+785,Linda Mutiso,linda.mutiso@example.com,"Reticulated Giraffe, June-October, Photography",Female,50,1,0
+786,Rose Kimani,rose.kimani@example.com,"June-September; December-February, Bird watching, Lion",Female,26,2,1
+787,Daniel Cheruiyot,daniel.cheruiyot@example.com,"Camping, Baboon, wildlife",Male,46,1,0
+788,James Mwangi,james.mwangi@example.com,"cultural safaris, Dugong, wildlife",Male,32,1,2
+789,Robert Onyango,robert.onyango@example.com,"June-September, Guided walks, Elephant",Female,63,2,1
+790,Alice Leshoone,alice.leshoone@example.com,"June-Ocober, cultural safaris, Sandgrouse",Male,31,1,0
+791,Alice Kirimi,alice.kirimi@example.com,"Gazelle, Camping, safari",Female,70,1,0
+792,Margaret Onyango,margaret.onyango@example.com,"cultural safaris, June-October; December-March, Orxy",Female,52,1,0
+793,Robert Okello,robert.okello@example.com,"July-October, Elephant tracking & observation, Gerenuk",Female,42,2,2
+794,Elizabeth Okello,elizabeth.okello@example.com,"Birdwatching, June-October; January-March, Common Zebra",Female,59,2,1
+795,David Okello,david.okello@example.com,"June-October; December-March, Warrior Games, Giraffe",Female,33,1,0
+796,Lucy Aisha,lucy.aisha@example.com,"Sandgrouse, Grassland Restoration Tours, hiking",Female,32,1,0
+797,Anne Okello,anne.okello@example.com,"Safaris, Secretary Bird, June-October; November-May",Male,18,1,0
+798,Peter Nyambura,peter.nyambura@example.com,"Ostrich, Spa treatments, safari",Female,34,2,1
+799,Grace Kamau,grace.kamau@example.com,"July-October; December-March, Bird watching, Reticulated Giraffe",Female,33,1,2
+800,James Kimani,james.kimani@example.com,"Elephant tracking & observation, Common Zebra, hiking",Male,40,1,2
+801,Daniel Kiptoo,daniel.kiptoo@example.com,"Fly camping, June-October; December-March, safari",Male,38,2,0
+802,Catherine Barasa,catherine.barasa@example.com,"Eland, Game Drives, June-October",Female,43,1,0
+803,Anne Leshoone,anne.leshoone@example.com,"Walking safaris, June-October; December-March, Vulturine Guineafowl",Female,51,2,1
+804,David Aisha,david.aisha@example.com,"June-October; December-March, Camel trekking, July",Male,58,1,0
+805,Jane Leshoone,jane.leshoone@example.com,"June-September, Elephant, hiking",Male,66,1,2
+806,Mary Kiptoo,mary.kiptoo@example.com,"Birdwatching, June-October; December-March, Impala",Male,39,2,1
+807,Talia Waweru,talia.waweru@example.com,"June-September; December-February, Game drives, Avi-fauna",Male,26,2,1
+808,Alice Mutiso,alice.mutiso@example.com,"June-October, Waterfall visits & natural pools, Hippo",Female,47,1,0
+809,David Njeri,david.njeri@example.com,"Photography, African Wild Dog, safari",Female,67,1,2
+810,Joseph Korir,joseph.korir@example.com,"Dolphin, June-September; December-February, Birdwatching",Male,64,2,1
+811,Margaret Njeri,margaret.njeri@example.com,"Community cultural tours, June-October, Buffalo",Female,42,2,1
+812,Lucy Aisha,lucy.aisha@example.com,"Community cultural tours, Lobster, June-September",Female,21,2,0
+813,Peter Obiero,peter.obiero@example.com,"Baboon, June-October, wildlife",Female,22,1,2
+814,Samuel Okello,samuel.okello@example.com,"Birdwatching, June-October, Eland",Female,26,1,2
+815,James Korir,james.korir@example.com,"JuneOctober; DecemberMarch, Wildlife tracking, Buffalo",Male,21,1,1
+816,Daniel Chebet,daniel.chebet@example.com,"Game Drives, Leopard, June-October; December-March",Male,54,1,2
+817,Samuel Nyambura,samuel.nyambura@example.com,"June-September; January-February, Buffalo, Bird watching",Female,45,1,0
+818,Mary Otieno,mary.otieno@example.com,"June-October; December-March, Photos & Videos, Crocodile",Male,69,2,0
+819,Charles Koech,charles.koech@example.com,"Giraffe, JuneOctober; DecemberMarch, Game drives",Female,68,1,1
+820,David Obiero,david.obiero@example.com,"June-September, Warrior Games, wildlife",Female,61,1,1
+821,Mary Leshoone,mary.leshoone@example.com,"June-October, Bird watching, safari",Female,57,1,2
+822,David Aisha,david.aisha@example.com,"June-September, Gazelle, wildlife",Female,21,1,0
+823,Robert Aisha,robert.aisha@example.com,"June-October; December-March, Zebra, Bird watching",Male,60,1,2
+824,Grace Waweru,grace.waweru@example.com,"Crab, Birdwatching, June-October",Female,51,2,2
+825,Michael Mutiso,michael.mutiso@example.com,"June-October; December-March, Carbon Project Insights, Elephant",Female,61,2,1
+826,Margaret Mwangi,margaret.mwangi@example.com,"June-October, Birdwatching, Vulturine Guineafowl",Male,35,2,0
+827,Alice Barasa,alice.barasa@example.com,"Game drives, Shore Bird, hiking",Female,68,2,0
+828,Farouk Korir,farouk.korir@example.com,"Ostrich, Nature walks, December-March; July October",Female,66,2,2
+829,Mary Kiptoo,mary.kiptoo@example.com,"Camping, June-September; December-February, hiking",Female,56,1,0
+830,Robert Okello,robert.okello@example.com,"June-Ocober, Game drives, safari",Male,54,1,0
+831,Farouk Kamau,farouk.kamau@example.com,"Bird watching, December-March; July October, Ostrich",Male,23,2,2
+832,David Barasa,david.barasa@example.com,"Walking safaris, Leopard, hiking",Female,59,2,1
+833,Farouk Chebet,farouk.chebet@example.com,"Elephant, River safaris & canoe excursions, July",Male,49,2,1
+834,Michael Obiero,michael.obiero@example.com,"Sea Bird, Mangrove canoe excursions, July",Male,69,2,1
+835,Rose Chebet,rose.chebet@example.com,"Photography, June-October, Elephant",Female,61,2,2
+836,Mary Kamau,mary.kamau@example.com,"June-October; December-March, Lesser Kudu, hiking",Female,53,2,0
+837,Peter Kimani,peter.kimani@example.com,"June-October, Nature Walks, Eland",Male,36,2,2
+838,Talia Korir,talia.korir@example.com,"June-October, Elephant, July",Male,63,2,2
+839,Linda Kamau,linda.kamau@example.com,"June-October; December-March, Bird watching, safari",Female,64,1,1
+840,Robert Korir,robert.korir@example.com,"Reticulated Giraffe, June-October, Bush Walks",Male,39,1,0
+841,Farida Ochieng,farida.ochieng@example.com,"Oryx, Camping, June-October",Male,39,1,1
+842,Talia Barasa,talia.barasa@example.com,"Retuculated Giraffe, Camping, June-September",Male,36,2,0
+843,Charles Onyango,charles.onyango@example.com,"Birdwatching, Grevy's Zebra, July-October",Female,39,2,0
+844,Farida Njeri,farida.njeri@example.com,"Crocodile, Birdwatching, safari",Female,44,2,1
+845,Catherine Kirimi,catherine.kirimi@example.com,"Nature Walks, Elephant, July",Female,21,2,1
+846,James Kamau,james.kamau@example.com,"Guided Safaris, Somali Ostrich, wildlife",Female,26,1,2
+847,Paul Kimani,paul.kimani@example.com,"Elephant, Photography, safari",Male,29,1,0
+848,Lucy Leshoone,lucy.leshoone@example.com,"Cheetah, Game drives and guided walks, June-October; December-March",Female,44,2,0
+849,Michael Okello,michael.okello@example.com,"Cheetah, Rangeland tours, wildlife",Female,59,1,0
+850,Joseph Leshoone,joseph.leshoone@example.com,"Elephant tracking, Gerenuk, June-October; December-March",Male,51,2,0
+851,Lucy Okello,lucy.okello@example.com,"Photos & Videos, Grevy's Zebra, June-October; November-May",Female,68,2,0
+852,Samuel Cheruiyot,samuel.cheruiyot@example.com,"June-October; December-March, African Wild Dog, July",Male,45,2,2
+853,John Kirimi,john.kirimi@example.com,"Forest hiking & trekking, June-September, safari",Male,58,2,0
+854,Jane Otieno,jane.otieno@example.com,"Fishing, July-October; December-March, safari",Male,57,2,2
+855,Susan Kamau,susan.kamau@example.com,"Birdwatching, July-October, Grant's Gazelle",Male,66,1,1
+856,Mary Muthoni,mary.muthoni@example.com,"Walking safaris, June-September; December-February, hiking",Male,23,1,2
+857,Rose Obiero,rose.obiero@example.com,"June-October, African Crowned Eagle, Birdwatching & photography safaris",Female,69,1,2
+858,Catherine Koech,catherine.koech@example.com,"June-October; December-March, Reticulated Giraffe, wildlife",Male,65,1,2
+859,David Leshoone,david.leshoone@example.com,"June-October; December-March, Bird watching, Impala",Male,24,2,1
+860,George Obiero,george.obiero@example.com,"June-October; November-May, Fishing, Baboon",Male,61,1,0
+861,Rose Leshoone,rose.leshoone@example.com,"African Wild Dog, Camel ridES, July",Female,18,1,2
+862,Elizabeth Nyambura,elizabeth.nyambura@example.com,"Retuculated Giraffe, June-October, Camel ridES",Female,36,1,1
+863,Margaret Korir,margaret.korir@example.com,"June-October; December-March, Warthog, Exclusive tented camp",Female,34,1,2
+864,Talia Mutiso,talia.mutiso@example.com,"June-October; December-March, Warrior Games, Leopard",Female,41,2,2
+865,Farida Kimani,farida.kimani@example.com,"Mangrove tours, July-October, Grevy's Zebra",Male,24,2,1
+866,Paul Obiero,paul.obiero@example.com,"June-September, Common Zebra, Night game drives",Male,35,2,2
+867,Charles Mwangi,charles.mwangi@example.com,"Birdwatching, Hippo, July",Male,55,2,2
+868,Margaret Okello,margaret.okello@example.com,"June-October, Elephant, Game drives",Male,57,2,0
+869,Linda Njeri,linda.njeri@example.com,"June-Ocober, Coastal Antelope, wildlife",Female,56,1,1
+870,Charles Wanjiku,charles.wanjiku@example.com,"July-October, Night game drives, Buffalo",Male,38,2,2
+871,Jane Waweru,jane.waweru@example.com,"Oryx, June-October, Guided walks",Male,50,1,1
+872,Michael Leshoone,michael.leshoone@example.com,"Birdwatching, Beisa Oryx, June-October; December-March",Female,61,1,1
+873,Lucy Aisha,lucy.aisha@example.com,"Beisa Orxy, June-September, Landscape exploration",Female,21,2,0
+874,Michael Aisha,michael.aisha@example.com,"Game drives, Grevy's Zebra, July",Female,66,2,0
+875,Robert Kimani,robert.kimani@example.com,"Grevy's Zebra, June-Ocober, wildlife",Female,54,2,0
+876,Joseph Aisha,joseph.aisha@example.com,"June-October, Heron, safari",Female,28,2,2
+877,George Kiptoo,george.kiptoo@example.com,"de brazza's colobus monkey, June-September; January-February, wildlife",Female,45,2,2
+878,Farida Obiero,farida.obiero@example.com,"Hyena, June-October; December-March, Photography safaris",Male,35,1,2
+879,Talia Aisha,talia.aisha@example.com,"Game Drives, Hyena, safari",Male,59,1,2
+880,David Obiero,david.obiero@example.com,"June-October; December-March, Game drives, safari",Male,21,2,2
+881,Alice Chebet,alice.chebet@example.com,"Safaris, June-September, Cheetah",Male,66,1,2
+882,Jane Nyambura,jane.nyambura@example.com,"Sea Bird, Photoghraphic safaris, June-October; December-March",Male,67,1,1
+883,Linda Kiptoo,linda.kiptoo@example.com,"Lesser Kudu, Guided walks, June-October; December-March",Male,19,2,1
+884,Susan Muthoni,susan.muthoni@example.com,"Wild Dog, Camping, hiking",Male,57,2,0
+885,Lucy Kirimi,lucy.kirimi@example.com,"Birdwatching, Buffalo, June-October",Male,30,2,2
+886,Samuel Ochieng,samuel.ochieng@example.com,"Game drives, Zebra, wildlife",Female,46,1,1
+887,Grace Mwangi,grace.mwangi@example.com,"June-October, Honey hunting, wildlife",Male,18,1,0
+888,George Chebet,george.chebet@example.com,"Honey hunting, African Elephant, hiking",Male,54,2,0
+889,John Okello,john.okello@example.com,"Giraffe, August-December, Night game drives",Female,42,2,0
+890,Alice Kimani,alice.kimani@example.com,"Camping, Cheetah, June-October",Male,33,1,0
+891,Charles Chebet,charles.chebet@example.com,"Grevy's Zebra, June-October; December-March, Photoghraphic safaris",Female,53,1,1
+892,Linda Njeri,linda.njeri@example.com,"Forest hiking & trekking, July-October; December-March, safari",Female,37,1,1
+893,Farouk Cheruiyot,farouk.cheruiyot@example.com,"Birdwatching, June-October; December-March, Eland",Male,68,2,1
+894,Elizabeth Cheruiyot,elizabeth.cheruiyot@example.com,"Gerenuk, Birdwatching & photography safaris, wildlife",Male,31,2,0
+895,Jane Cheruiyot,jane.cheruiyot@example.com,"Avi-fauna, Nature Walks, June-October",Male,43,1,0
+896,Michael Waweru,michael.waweru@example.com,"July-October, Rothchild's Giraffe, Canopy Walk",Female,27,2,2
+897,Catherine Kiptoo,catherine.kiptoo@example.com,"June-October, Beisa Oryx, Grassland Restoration Tours",Male,60,1,2
+898,Robert Obiero,robert.obiero@example.com,"June-October, Buffalo, Bird watching",Female,38,2,0
+899,Robert Mutiso,robert.mutiso@example.com,"Zebra, Elephant tracking, July",Female,25,1,1
+900,Farouk Okello,farouk.okello@example.com,"June-October; December-March, Photos & Videos, safari",Female,43,2,0
+901,David Mwangi,david.mwangi@example.com,"Reticulated Giraffe, Birdwatching, June-October; December-March",Female,64,2,2
+902,Catherine Obiero,catherine.obiero@example.com,"African Elephant, June-October; December-March, Birdwatching",Male,52,2,2
+903,Linda Ochieng,linda.ochieng@example.com,"Orxy, Game drives, June-October; December-March",Female,46,2,1
+904,Paul Korir,paul.korir@example.com,"Grevy's Zebra, June-October, Game Drives",Female,63,1,0
+905,Farouk Chebet,farouk.chebet@example.com,"Birdwatching, Beisa Orxy, July",Female,19,1,2
+906,Grace Nyambura,grace.nyambura@example.com,"Elephant, Birdwatching, July",Male,42,1,1
+907,Peter Ochieng,peter.ochieng@example.com,"June-October, Reticulated Giraffe, Snorkeling and Diving in coral reefs",Female,28,2,2
+908,Mary Ochieng,mary.ochieng@example.com,"June-October, Oryx, Bird watching",Male,36,2,1
+909,John Kirimi,john.kirimi@example.com,"Reticulated Giraffe, Forest hiking & trekking, June-October",Male,31,2,2
+910,Michael Wanjiku,michael.wanjiku@example.com,"Cheetah, June-October; December-March, Photos & Videos",Male,35,2,2
+911,Talia Chebet,talia.chebet@example.com,"Hyena, JuneOctober; DecemberMarch, Camel trekking",Female,57,1,0
+912,Samuel Ochieng,samuel.ochieng@example.com,"Grevy's Zebra, August-December, Bird watching",Female,51,1,1
+913,Jane Waweru,jane.waweru@example.com,"Grassland Restoration Tours, Greater Kudu, June-October",Male,65,1,1
+914,Margaret Mwangi,margaret.mwangi@example.com,"Buffalo, Bird watching, June-October; January-March",Female,60,1,2
+915,Rose Okello,rose.okello@example.com,"Night game drives, Elephant, June-October; November-May",Male,61,1,0
+916,Mary Onyango,mary.onyango@example.com,"Elephant, Camping, June-Ocober",Female,57,1,2
+917,Peter Kamau,peter.kamau@example.com,"Reticulated Giraffe, June-October; December-March, July",Male,53,2,2
+918,Michael Onyango,michael.onyango@example.com,"Eland, Game drives (both day and night), June-October",Male,61,2,2
+919,Linda Chebet,linda.chebet@example.com,"Lobster, June-September, July",Male,54,1,1
+920,Elizabeth Onyango,elizabeth.onyango@example.com,"June-October, Bird watching, safari",Female,20,2,0
+921,Charles Kirimi,charles.kirimi@example.com,"Nature Walks, June-October; December-March, Sea Turtle",Male,37,1,2
+922,Mary Obiero,mary.obiero@example.com,"Grevy's Zebra, June-Ocober, Turtle conservation and hatchling release experiences",Male,23,1,2
+923,John Kamau,john.kamau@example.com,"Carmel Rides, Cheetah, June-September",Male,37,2,2
+924,Farida Onyango,farida.onyango@example.com,"Gerenuk, December-March; July October, Game drives",Female,34,1,1
+925,John Koech,john.koech@example.com,"Bush Walks, Somali Ostrich, safari",Female,31,2,2
+926,Joseph Muthoni,joseph.muthoni@example.com,"Buffalo, Game drives, June-October",Male,56,1,1
+927,Grace Kimani,grace.kimani@example.com,"Photography, Pangolin, June-October",Female,28,1,1
+928,Jane Mutiso,jane.mutiso@example.com,"June-October; December-March, Sea Bird, Bird watching",Female,22,1,1
+929,Jane Wanjiku,jane.wanjiku@example.com,"Game drives, June-October; December-March, July",Male,50,1,1
+930,James Onyango,james.onyango@example.com,"African Elephant, June-October, Game Drives",Male,56,2,1
+931,Susan Koech,susan.koech@example.com,"June-September, Night game drives, Eland",Female,59,1,0
+932,Grace Barasa,grace.barasa@example.com,"Camping, December-March; July October, Retuculated Giraffe",Male,56,1,1
+933,Lucy Ochieng,lucy.ochieng@example.com,"June-October; December-March, Elephant tracking & observation, Buffalo",Male,36,2,1
+934,Jane Kiptoo,jane.kiptoo@example.com,"Grevy's Zebra, June-October, Turtle conservation and hatchling release experiences",Male,48,2,2
+935,Linda Wanjiku,linda.wanjiku@example.com,"Ostrich, June-October; December-March, wildlife",Male,22,1,0
+936,Peter Muthoni,peter.muthoni@example.com,"June-October, Black Rhino, Camping",Female,39,1,0
+937,Talia Barasa,talia.barasa@example.com,"Hiking, Impala, July-October; December-March",Female,42,2,2
+938,John Kimani,john.kimani@example.com,"Zebra, June-October, Classic Game Drives",Female,70,1,1
+939,Talia Mwangi,talia.mwangi@example.com,"Birdwatching, Red Duiker, wildlife",Male,61,2,0
+940,George Kamau,george.kamau@example.com,"Zebra, Fishing, June-September; December-February",Female,41,1,1
+941,Joseph Nyambura,joseph.nyambura@example.com,"June-October, Camping, Bush Pig",Female,49,2,2
+942,Daniel Kimani,daniel.kimani@example.com,"Orxy, Cultural Tour, June-September; December-February",Male,47,1,0
+943,Jane Okello,jane.okello@example.com,"June-October; December-March, African Elephant, wildlife",Male,70,2,1
+944,John Muthoni,john.muthoni@example.com,"Lion, December-March; July October, Bird watching",Male,60,2,0
+945,James Aisha,james.aisha@example.com,"Carbon Project Insights, December-March; July October, safari",Male,26,2,0
+946,David Kiptoo,david.kiptoo@example.com,"Pelican, Game drives, July",Male,45,1,1
+947,Joseph Cheruiyot,joseph.cheruiyot@example.com,"August-December, Nature walks, Elephant",Male,28,2,1
+948,George Kirimi,george.kirimi@example.com,"Somali Ostrich, JuneOctober; DecemberMarch, July",Male,22,1,0
+949,Alice Waweru,alice.waweru@example.com,"Game drives, Grevy's Zebra, June-Ocober",Female,22,2,2
+950,Rose Onyango,rose.onyango@example.com,"cultural safaris, June-October; December-March, Hippo",Female,51,2,0
+951,Lucy Waweru,lucy.waweru@example.com,"June-October; December-March, Elephant, wildlife",Female,39,1,2
+952,Catherine Korir,catherine.korir@example.com,"Guided Safaris, Lesser Kudu, June-September",Female,18,1,0
+953,Paul Kiptoo,paul.kiptoo@example.com,"Camping, Leopard, July",Female,47,1,1
+954,Linda Korir,linda.korir@example.com,"Grevy's Zebra, JuneOctober; DecemberMarch, wildlife",Male,60,2,2
+955,Grace Koech,grace.koech@example.com,"Zebra, Mangrove canoe excursions, June-October",Male,31,2,2
+956,Peter Ochieng,peter.ochieng@example.com,"Hyena, Spa treatments, June-October; December-March",Male,20,1,0
+957,David Onyango,david.onyango@example.com,"August-December, Buffalo, Guided walks",Male,42,1,0
+958,Daniel Okello,daniel.okello@example.com,"Bush Walks, JuneOctober; DecemberMarch, Red Duiker",Male,39,1,2
+959,Charles Chebet,charles.chebet@example.com,"Grevy's Zebra, Forest hiking & trekking, June-October; December-March",Female,39,1,1
+960,Joseph Kiptoo,joseph.kiptoo@example.com,"June-October, Slow Safari, Avi-fauna",Female,56,1,2
+961,Mary Leshoone,mary.leshoone@example.com,"Somali Ostrich, June-October; December-March, wildlife",Male,60,1,2
+962,Robert Korir,robert.korir@example.com,"Grassland Restoration Tours, African Elephant, July-October",Female,67,2,1
+963,Paul Barasa,paul.barasa@example.com,"Oryx, Game drives, safari",Female,30,1,1
+964,Robert Kiptoo,robert.kiptoo@example.com,"Cheetah, June-October, Photoghraphic safaris",Male,24,1,0
+965,Charles Cheruiyot,charles.cheruiyot@example.com,"Ostrich, Birdwatching, July",Female,22,1,0
+966,Margaret Otieno,margaret.otieno@example.com,"Birdwatching, June-September, Grevy's Zebra",Male,24,1,0
+967,Catherine Chebet,catherine.chebet@example.com,"Ostrich, June-October, Grassland Restoration Tours",Female,45,2,1
+968,Michael Leshoone,michael.leshoone@example.com,"JuneOctober; DecemberMarch, Game drives and guided walks, Gerenuk",Male,65,1,2
+969,Peter Wanjiku,peter.wanjiku@example.com,"June-October, Camping, Cheetah",Male,63,1,1
+970,Lucy Okello,lucy.okello@example.com,"Community cultural tours, June-October, Grevy's Zebra",Female,21,1,0
+971,Michael Wanjiku,michael.wanjiku@example.com,"Grevy's Zebra, Camping, June-October; December-March",Female,41,2,2
+972,Talia Njeri,talia.njeri@example.com,"June-October; December-March, Birdwatching, Zebra",Male,48,2,0
+973,Rose Kimani,rose.kimani@example.com,"July-October; December-March, Hiking, July",Male,58,1,2
+974,Mary Kiptoo,mary.kiptoo@example.com,"Crocodile, June-October; November-May, Game drives",Female,57,2,1
+975,Michael Okello,michael.okello@example.com,"June-September, Bird watching, Elephant",Male,60,1,0
+976,George Kamau,george.kamau@example.com,"June-October; December-March, Elephant, wildlife",Female,66,1,1
+977,Anne Mwangi,anne.mwangi@example.com,"Game Drives, June-September; January-February, safari",Male,31,1,1
+978,Daniel Kimani,daniel.kimani@example.com,"June-September, Safaris, Bush Buck",Female,35,2,1
+979,Robert Kirimi,robert.kirimi@example.com,"Lesser Kudu, June-Ocober, Hiking",Male,45,1,2
+980,Elizabeth Wanjiku,elizabeth.wanjiku@example.com,"Photos & Videos, June-October, Hippo",Male,32,1,1
+981,Catherine Chebet,catherine.chebet@example.com,"Zebra, June-October, hiking",Male,25,1,1
+982,Joseph Kamau,joseph.kamau@example.com,"June-October; January-March, Orxy, Birdwatching",Female,40,2,2
+983,Linda Kamau,linda.kamau@example.com,"June-October; December-March, Cheetah, Mangrove canoe excursions",Male,60,2,1
+984,Lucy Barasa,lucy.barasa@example.com,"June-October, Orxy, wildlife",Female,28,2,1
+985,Robert Cheruiyot,robert.cheruiyot@example.com,"Game drives, June-September, Grevy's Zebra",Male,49,1,1
+986,Farida Obiero,farida.obiero@example.com,"December-March; July October, Hornbill, wildlife",Male,41,1,2
+987,James Okello,james.okello@example.com,"Game drives, Dugong, July",Male,50,2,2
+988,Charles Muthoni,charles.muthoni@example.com,"Swimming, Giraffe, July",Female,37,1,0
+989,Charles Aisha,charles.aisha@example.com,"Ostrich, June-October; December-March, July",Female,31,2,1
+990,Linda Nyambura,linda.nyambura@example.com,"June-October; January-March, Stork, Waterfall visits & natural pools",Female,37,2,2
+991,Anne Cheruiyot,anne.cheruiyot@example.com,"June-September, Bushbuck, July",Male,43,1,1
+992,Robert Chebet,robert.chebet@example.com,"June-Ocober, Bird watching, hiking",Male,34,1,2
+993,Robert Waweru,robert.waweru@example.com,"Game drives (both day and night), Bush Buck, safari",Female,20,1,2
+994,Farouk Cheruiyot,farouk.cheruiyot@example.com,"Grassland Restoration Tours, Ostrich, July-October",Male,52,1,2
+995,Susan Kirimi,susan.kirimi@example.com,"Game drives, Zebra, June-September",Female,58,1,0
+996,Elizabeth Leshoone,elizabeth.leshoone@example.com,"Generuk, June-October; December-March, Camping",Female,66,1,1
+997,Catherine Ochieng,catherine.ochieng@example.com,"Photos & Videos, Zebra, June-October; December-March",Female,52,1,2
+998,Paul Koech,paul.koech@example.com,"June-October, Camel trekking, Eland",Male,60,1,1
+999,Alice Otieno,alice.otieno@example.com,"Grassland Restoration Tours, December-March; July October, Oryx",Female,25,2,2

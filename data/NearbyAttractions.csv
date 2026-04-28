@@ -1,0 +1,35 @@
+attraction_id,attraction,location,category,latitude,longitude
+101,Lewa Wildlife Conservancy,"Meru, Kenya",conservancy,0.22538,37.44086
+102,Reteti Elephant Sanctuary,"Namunyak, Kenya",elephant_sanctuary,1.1147199,37.4602165
+103,Mt. Ololokwe,"Samburu, Kenya",hiking,0.847473,37.531054
+104,Samburu National Reserve,"Samburu, Kenya",game_reserve,0.6110771,37.5375057
+105,Shaba National Reserve,"Isiolo, Kenya",game_reserve,0.640193,37.830009
+106,Buffalo Springs National Reserve,"Isiolo, Kenya",game_reserve,0.525655,37.59144
+107,Ol Pejeta Conservancy,"Laikipia,Kenya",conservancy ,0.022384,36.8584122
+108,Meru National Park,"Meru,Kenya",national_park,0.1646262,38.1952579
+109,Umoja Village,"Samburu, Kenya",Matriarchal village,0.6318753,37.6400938
+110,Mathews Range ,"Samburu, Kenya",viewpoint,1.2514333,37.2451691
+111,Gotu Falls,"Isiolo, Kenya",waterfall,0.6248487,37.8512309
+112,Magado crater,"Isiolo, Kenya",crater,0.612273,38.044178
+113,Mt. Nyiru,"Samburu, Kenya",hiking,1.2154506,36.954107
+114,Marsabit National Park,"Marsabit,Kenya",national_park,2.179234,37.958126
+115,Lamu Old Town,"Lamu,Kenya",historical_site,-2.2695575,40.9006408
+116,Borana Wildlife Conservancy,"Laikipia,Kenya",conservancy ,0.2233039,37.3185938
+117,Kiwayu Island,"Lamu,Kenya",island,-2.0006498,41.2733279
+118,Lake Moa,"Lamu,Kenya",lake,-2.3601689,40.3126913
+119,Shulmai Community Conservancy,"Nanyuki,Kenya",conservancy,0.0841621,37.0399231
+120,Mkombani Temporary Lake,"Tana River,Kenya",lake,-1.275207713,39.05342609
+121,Lokoros Island,"Baringo,Kenya",island,0.7027371,36.0628376
+122,Bakuli Springs,"Marsabit,Kenya",spring,2.3354966,37.9943453
+123,Olkokwe Island,"Baringo,Kenya",island,0.1434547,36.1219474
+124,Sirikoi,"Meru, Kenya",lodge,0.2076,37.4334
+125,Loisaba Lodo Springs,"Laikipia,Kenya",lodge,0.6376395,36.8187026
+126,Lewa Safari Camp by Elewana,"Meru, Kenya",campground,0.252986,37.388863
+127,Sabache Camp,"Samburu, Kenya",campground,0.8577518,37.5434583
+128,Hirola Sanctuary,"Garissa,Kenya",hirola_sanctuary,-0.4532293,39.6460988
+129,Oldonyiro Community Conservancy,"Isiolo, Kenya",conservancy,0.7028247,37.2981572
+130,The Ol Lentille Conservancy,"Laikipia,Kenya",conservancy,0.5553236,37.1044125
+131,Ol Jogi Wildlife Conservancy,"Laikipia,Kenya",conservancy,0.3145033,36.9755982
+132,Mugie Ranch,"Samburu, Kenya",ranch,1.2154506,36.954107
+133,Tana Primate National Researve,"Tana River,Kenya",game_reserve,-1.934654,40.134893
+134,Uvondo Island,"Lamu,Kenya",island,-2.017904231,41.16991374
